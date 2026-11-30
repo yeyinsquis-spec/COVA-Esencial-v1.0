@@ -1,1 +1,124 @@
-cGFja2FnZSBjb20uY292YS5lc2VuY2lhbC51aS5uYXZpZ2F0aW9uCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Cb3gKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFNpemUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuU25hY2tiYXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHRCdXR0b24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuTGF1bmNoZWRFZmZlY3QKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5jb2xsZWN0QXNTdGF0ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5Db2xvcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCmltcG9ydCBhbmRyb2lkeC5uYXZpZ2F0aW9uLmNvbXBvc2UuTmF2SG9zdAppbXBvcnQgYW5kcm9pZHgubmF2aWdhdGlvbi5jb21wb3NlLmNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4Lm5hdmlnYXRpb24uY29tcG9zZS5yZW1lbWJlck5hdkNvbnRyb2xsZXIKaW1wb3J0IGNvbS5jb3ZhLmVzZW5jaWFsLnVpLnNjcmVlbnMuKgppbXBvcnQgY29tLmNvdmEuZXNlbmNpYWwudWkudGhlbWUuQ292YURhbmdlcgppbXBvcnQgY29tLmNvdmEuZXNlbmNpYWwudWkudGhlbWUuQ292YUdyZWVuRGFyawppbXBvcnQgY29tLmNvdmEuZXNlbmNpYWwudmlld21vZGVsLkNvdmFWaWV3TW9kZWwKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5kZWxheQoKQENvbXBvc2FibGUKZnVuIENvdmFOYXZHcmFwaCh2aWV3TW9kZWw6IENvdmFWaWV3TW9kZWwpIHsKICAgIHZhbCBuYXZDb250cm9sbGVyID0gcmVtZW1iZXJOYXZDb250cm9sbGVyKCkKICAgIHZhbCB1aVN0YXRlIGJ5IHZpZXdNb2RlbC51aVN0YXRlLmNvbGxlY3RBc1N0YXRlKCkKCiAgICBMYXVuY2hlZEVmZmVjdCh1aVN0YXRlLm1lbnNhamVFc3RhZG8pIHsKICAgICAgICBpZiAodWlTdGF0ZS5tZW5zYWplRXN0YWRvICE9IG51bGwpIHsKICAgICAgICAgICAgZGVsYXkoMzUwMCkKICAgICAgICAgICAgdmlld01vZGVsLmxpbXBpYXJNZW5zYWplKCkKICAgICAgICB9CiAgICB9CgogICAgQm94KG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFNpemUoKSkgewogICAgICAgIE5hdkhvc3QobmF2Q29udHJvbGxlciA9IG5hdkNvbnRyb2xsZXIsIHN0YXJ0RGVzdGluYXRpb24gPSAiaG9tZSIpIHsKICAgICAgICAgICAgY29tcG9zYWJsZSgiaG9tZSIpIHsKICAgICAgICAgICAgICAgIEhvbWVTY3JlZW4oCiAgICAgICAgICAgICAgICAgICAgdWlTdGF0ZSA9IHVpU3RhdGUsCiAgICAgICAgICAgICAgICAgICAgb25TZWxlY3RDYXNldGEgPSB2aWV3TW9kZWw6OnNlbGVjY2lvbmFyQ2FzZXRhLAogICAgICAgICAgICAgICAgICAgIG9uTmF2aWdhdGUgPSB7IHJvdXRlIC0+IG5hdkNvbnRyb2xsZXIubmF2aWdhdGUocm91dGUpIH0KICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgICAgICBjb21wb3NhYmxlKCJyZXBvcnRlcyIpIHsKICAgICAgICAgICAgICAgIFJlcG9ydGVzU2NyZWVuKAogICAgICAgICAgICAgICAgICAgIHVpU3RhdGUgPSB1aVN0YXRlLAogICAgICAgICAgICAgICAgICAgIG9uR3VhcmRhclJlcG9ydGUgPSB2aWV3TW9kZWw6Omd1YXJkYXJSZXBvcnRlLAogICAgICAgICAgICAgICAgICAgIG9uRWxpbWluYXJSZXBvcnRlID0gdmlld01vZGVsOjplbGltaW5hclJlcG9ydGUsCiAgICAgICAgICAgICAgICAgICAgb25SZWdpc3RyYXJEaXN0cmlidWNpb24gPSB2aWV3TW9kZWw6OnJlZ2lzdHJhckRpc3RyaWJ1Y2lvbiwKICAgICAgICAgICAgICAgICAgICBvbk1vc3RyYXJNZW5zYWplID0gdmlld01vZGVsOjptb3N0cmFyTWVuc2FqZSwKICAgICAgICAgICAgICAgICAgICBvbkJhY2sgPSB7IG5hdkNvbnRyb2xsZXIucG9wQmFja1N0YWNrKCkgfQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGNvbXBvc2FibGUoInJlY29ycmlkb3MiKSB7CiAgICAgICAgICAgICAgICBSZWNvcnJpZG9zU2NyZWVuKAogICAgICAgICAgICAgICAgICAgIHVpU3RhdGUgPSB1aVN0YXRlLAogICAgICAgICAgICAgICAgICAgIG9uU2VsZWN0Q2FzZXRhID0gdmlld01vZGVsOjpzZWxlY2Npb25hckNhc2V0YSwKICAgICAgICAgICAgICAgICAgICBvbkd1YXJkYXJSZWNvcnJpZG8gPSB2aWV3TW9kZWw6Omd1YXJkYXJSZWNvcnJpZG8sCiAgICAgICAgICAgICAgICAgICAgb25FbGltaW5hclJlY29ycmlkbyA9IHZpZXdNb2RlbDo6ZWxpbWluYXJSZWNvcnJpZG8sCiAgICAgICAgICAgICAgICAgICAgb25SZWdpc3RyYXJEaXN0cmlidWNpb24gPSB2aWV3TW9kZWw6OnJlZ2lzdHJhckRpc3RyaWJ1Y2lvbiwKICAgICAgICAgICAgICAgICAgICBvbk1vc3RyYXJNZW5zYWplID0gdmlld01vZGVsOjptb3N0cmFyTWVuc2FqZSwKICAgICAgICAgICAgICAgICAgICBvbkJhY2sgPSB7IG5hdkNvbnRyb2xsZXIucG9wQmFja1N0YWNrKCkgfQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGNvbXBvc2FibGUoImRpc3RyaWJ1Y2lvbiIpIHsKICAgICAgICAgICAgICAgIERpc3RyaWJ1Y2lvblNjcmVlbigKICAgICAgICAgICAgICAgICAgICB1aVN0YXRlID0gdWlTdGF0ZSwKICAgICAgICAgICAgICAgICAgICBvbkd1YXJkYXJEZXN0aW5hdGFyaW8gPSB2aWV3TW9kZWw6Omd1YXJkYXJEZXN0aW5hdGFyaW8sCiAgICAgICAgICAgICAgICAgICAgb25FbGltaW5hckRlc3RpbmF0YXJpbyA9IHZpZXdNb2RlbDo6ZWxpbWluYXJEZXN0aW5hdGFyaW8sCiAgICAgICAgICAgICAgICAgICAgb25BY3R1YWxpemFyRXN0YWRvRGlzdHJpYnVjaW9uID0gdmlld01vZGVsOjphY3R1YWxpemFyRXN0YWRvRGlzdHJpYnVjaW9uLAogICAgICAgICAgICAgICAgICAgIG9uRWxpbWluYXJEaXN0cmlidWNpb24gPSB2aWV3TW9kZWw6OmVsaW1pbmFyRGlzdHJpYnVjaW9uLAogICAgICAgICAgICAgICAgICAgIG9uTW9zdHJhck1lbnNhamUgPSB2aWV3TW9kZWw6Om1vc3RyYXJNZW5zYWplLAogICAgICAgICAgICAgICAgICAgIG9uQmFjayA9IHsgbmF2Q29udHJvbGxlci5wb3BCYWNrU3RhY2soKSB9CiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICAgICAgY29tcG9zYWJsZSgibWFudWFsIikgewogICAgICAgICAgICAgICAgTWFudWFsU2NyZWVuKAogICAgICAgICAgICAgICAgICAgIHVpU3RhdGUgPSB1aVN0YXRlLAogICAgICAgICAgICAgICAgICAgIG9uQmFjayA9IHsgbmF2Q29udHJvbGxlci5wb3BCYWNrU3RhY2soKSB9CiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICAgICAgY29tcG9zYWJsZSgiYXNpc3RlbnRlcyIpIHsKICAgICAgICAgICAgICAgIEFzaXN0ZW50ZXNTY3JlZW4oCiAgICAgICAgICAgICAgICAgICAgdWlTdGF0ZSA9IHVpU3RhdGUsCiAgICAgICAgICAgICAgICAgICAgb25Nb3N0cmFyTWVuc2FqZSA9IHZpZXdNb2RlbDo6bW9zdHJhck1lbnNhamUsCiAgICAgICAgICAgICAgICAgICAgb25CYWNrID0geyBuYXZDb250cm9sbGVyLnBvcEJhY2tTdGFjaygpIH0KICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgICAgICBjb21wb3NhYmxlKCJjb25maWd1cmFjaW9uIikgewogICAgICAgICAgICAgICAgQ29uZmlndXJhY2lvblNjcmVlbigKICAgICAgICAgICAgICAgICAgICB1aVN0YXRlID0gdWlTdGF0ZSwKICAgICAgICAgICAgICAgICAgICBvbkd1YXJkYXJQcmVmZXJlbmNpYXMgPSB2aWV3TW9kZWw6Omd1YXJkYXJQcmVmZXJlbmNpYXMsCiAgICAgICAgICAgICAgICAgICAgb25HdWFyZGFyQ2FzZXRhID0gdmlld01vZGVsOjpndWFyZGFyQ2FzZXRhLAogICAgICAgICAgICAgICAgICAgIG9uRWxpbWluYXJDYXNldGEgPSB2aWV3TW9kZWw6OmVsaW1pbmFyQ2FzZXRhLAogICAgICAgICAgICAgICAgICAgIG9uR2VuZXJhckpzb25SZXNwYWxkbyA9IHZpZXdNb2RlbDo6Z2VuZXJhckpzb25SZXNwYWxkbywKICAgICAgICAgICAgICAgICAgICBvbkltcG9ydGFySnNvblJlc3BhbGRvID0gdmlld01vZGVsOjppbXBvcnRhckpzb25SZXNwYWxkbywKICAgICAgICAgICAgICAgICAgICBvbk1vc3RyYXJNZW5zYWplID0gdmlld01vZGVsOjptb3N0cmFyTWVuc2FqZSwKICAgICAgICAgICAgICAgICAgICBvbkJhY2sgPSB7IG5hdkNvbnRyb2xsZXIucG9wQmFja1N0YWNrKCkgfQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICB2YWwgbWVuc2FqZSA9IHVpU3RhdGUubWVuc2FqZUVzdGFkbwogICAgICAgIGlmIChtZW5zYWplICE9IG51bGwpIHsKICAgICAgICAgICAgU25hY2tiYXIoCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgICAgICAgICAgLmFsaWduKEFsaWdubWVudC5Cb3R0b21DZW50ZXIpCiAgICAgICAgICAgICAgICAgICAgLnBhZGRpbmcoMTYuZHApLAogICAgICAgICAgICAgICAgY29udGFpbmVyQ29sb3IgPSBpZiAodWlTdGF0ZS5lc0Vycm9yKSBDb3ZhRGFuZ2VyIGVsc2UgQ292YUdyZWVuRGFyaywKICAgICAgICAgICAgICAgIGNvbnRlbnRDb2xvciA9IENvbG9yLldoaXRlLAogICAgICAgICAgICAgICAgYWN0aW9uID0gewogICAgICAgICAgICAgICAgICAgIFRleHRCdXR0b24ob25DbGljayA9IHsgdmlld01vZGVsLmxpbXBpYXJNZW5zYWplKCkgfSkgewogICAgICAgICAgICAgICAgICAgICAgICBUZXh0KCJPSyIsIGNvbG9yID0gQ29sb3IuV2hpdGUpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgIFRleHQobWVuc2FqZSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQo=
+package com.cova.esencial.ui.navigation
+
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.Snackbar
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.unit.dp
+import androidx.navigation.compose.NavHost
+import androidx.navigation.compose.composable
+import androidx.navigation.compose.rememberNavController
+import com.cova.esencial.ui.screens.*
+import com.cova.esencial.ui.theme.CovaDanger
+import com.cova.esencial.ui.theme.CovaGreenDark
+import com.cova.esencial.viewmodel.CovaViewModel
+import kotlinx.coroutines.delay
+
+@Composable
+fun CovaNavGraph(viewModel: CovaViewModel) {
+    val navController = rememberNavController()
+    val uiState by viewModel.uiState.collectAsState()
+
+    LaunchedEffect(uiState.mensajeEstado) {
+        if (uiState.mensajeEstado != null) {
+            delay(3500)
+            viewModel.limpiarMensaje()
+        }
+    }
+
+    Box(modifier = Modifier.fillMaxSize()) {
+        NavHost(navController = navController, startDestination = "home") {
+            composable("home") {
+                HomeScreen(
+                    uiState = uiState,
+                    onSelectCaseta = viewModel::seleccionarCaseta,
+                    onNavigate = { route -> navController.navigate(route) }
+                )
+            }
+            composable("reportes") {
+                ReportesScreen(
+                    uiState = uiState,
+                    onGuardarReporte = viewModel::guardarReporte,
+                    onEliminarReporte = viewModel::eliminarReporte,
+                    onRegistrarDistribucion = viewModel::registrarDistribucion,
+                    onMostrarMensaje = viewModel::mostrarMensaje,
+                    onBack = { navController.popBackStack() }
+                )
+            }
+            composable("recorridos") {
+                RecorridosScreen(
+                    uiState = uiState,
+                    onSelectCaseta = viewModel::seleccionarCaseta,
+                    onGuardarRecorrido = viewModel::guardarRecorrido,
+                    onEliminarRecorrido = viewModel::eliminarRecorrido,
+                    onRegistrarDistribucion = viewModel::registrarDistribucion,
+                    onMostrarMensaje = viewModel::mostrarMensaje,
+                    onBack = { navController.popBackStack() }
+                )
+            }
+            composable("distribucion") {
+                DistribucionScreen(
+                    uiState = uiState,
+                    onGuardarDestinatario = viewModel::guardarDestinatario,
+                    onEliminarDestinatario = viewModel::eliminarDestinatario,
+                    onActualizarEstadoDistribucion = viewModel::actualizarEstadoDistribucion,
+                    onEliminarDistribucion = viewModel::eliminarDistribucion,
+                    onMostrarMensaje = viewModel::mostrarMensaje,
+                    onBack = { navController.popBackStack() }
+                )
+            }
+            composable("manual") {
+                ManualScreen(
+                    uiState = uiState,
+                    onBack = { navController.popBackStack() }
+                )
+            }
+            composable("asistentes") {
+                AsistentesScreen(
+                    uiState = uiState,
+                    onMostrarMensaje = viewModel::mostrarMensaje,
+                    onBack = { navController.popBackStack() }
+                )
+            }
+            composable("configuracion") {
+                ConfiguracionScreen(
+                    uiState = uiState,
+                    onGuardarPreferencias = viewModel::guardarPreferencias,
+                    onGuardarCaseta = viewModel::guardarCaseta,
+                    onEliminarCaseta = viewModel::eliminarCaseta,
+                    onGenerarJsonRespaldo = viewModel::generarJsonRespaldo,
+                    onImportarJsonRespaldo = viewModel::importarJsonRespaldo,
+                    onMostrarMensaje = viewModel::mostrarMensaje,
+                    onBack = { navController.popBackStack() }
+                )
+            }
+        }
+
+        val mensaje = uiState.mensajeEstado
+        if (mensaje != null) {
+            Snackbar(
+                modifier = Modifier
+                    .align(Alignment.BottomCenter)
+                    .padding(16.dp),
+                containerColor = if (uiState.esError) CovaDanger else CovaGreenDark,
+                contentColor = Color.White,
+                action = {
+                    TextButton(onClick = { viewModel.limpiarMensaje() }) {
+                        Text("OK", color = Color.White)
+                    }
+                }
+            ) {
+                Text(mensaje)
+            }
+        }
+    }
+}
