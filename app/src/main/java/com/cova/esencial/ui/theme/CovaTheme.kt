@@ -1,1 +1,45 @@
-cGFja2FnZSBjb20uY292YS5lc2VuY2lhbC51aS50aGVtZQoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLmRhcmtDb2xvclNjaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuQ29sb3IKCi8vIENPVkEgMi4wIOKAlCBEaXNlw7FvIG5lw7NuIHByb2Zlc2lvbmFsOiBmb25kbyBhenVsIG5vY2hlIHByb2Z1bmRvLAovLyB2ZXJkZSBuZcOzbiBjb21vIGNvbG9yIHByaW5jaXBhbCB5IGNpYW4gbmXDs24gY29tbyBhY2VudG8uCnZhbCBDb3ZhQmdEYXJrID0gQ29sb3IoMHhGRjA0MDcwQykKdmFsIENvdmFTdXJmYWNlRGFyayA9IENvbG9yKDB4RkYwQTEyMTApCnZhbCBDb3ZhU3VyZmFjZUVsZXZhdGVkID0gQ29sb3IoMHhGRjEwMUYxOSkKdmFsIENvdmFHcmVlblByaW1hcnkgPSBDb2xvcigweEZGMDBGRjlEKQp2YWwgQ292YUdyZWVuRGFyayA9IENvbG9yKDB4RkYwQjNEMkEpCnZhbCBDb3ZhTmVvbkN5YW4gPSBDb2xvcigweEZGMDBFNUZGKQp2YWwgQ292YU5lb25Cb3JkZXIgPSBDb2xvcigweEZGMUU1QzQ2KQp2YWwgQ292YVRleHRQcmltYXJ5ID0gQ29sb3IoMHhGRkYyRkZGOSkKdmFsIENvdmFUZXh0U2Vjb25kYXJ5ID0gQ29sb3IoMHhGRjhGQjhBOCkKdmFsIENvdmFCb3JkZXIgPSBDb2xvcigweEZGMUU1QzQ2KQp2YWwgQ292YURhbmdlciA9IENvbG9yKDB4RkZGRjRENUUpCgpwcml2YXRlIHZhbCBDb3ZhRGFya0NvbG9ycyA9IGRhcmtDb2xvclNjaGVtZSgKICAgIHByaW1hcnkgPSBDb3ZhR3JlZW5QcmltYXJ5LAogICAgb25QcmltYXJ5ID0gQ29sb3IoMHhGRjAyMTIwQSksCiAgICBwcmltYXJ5Q29udGFpbmVyID0gQ292YUdyZWVuRGFyaywKICAgIG9uUHJpbWFyeUNvbnRhaW5lciA9IENvdmFUZXh0UHJpbWFyeSwKICAgIHNlY29uZGFyeSA9IENvdmFOZW9uQ3lhbiwKICAgIG9uU2Vjb25kYXJ5ID0gQ29sb3IoMHhGRjAyMTQxQSksCiAgICBiYWNrZ3JvdW5kID0gQ292YUJnRGFyaywKICAgIG9uQmFja2dyb3VuZCA9IENvdmFUZXh0UHJpbWFyeSwKICAgIHN1cmZhY2UgPSBDb3ZhU3VyZmFjZURhcmssCiAgICBvblN1cmZhY2UgPSBDb3ZhVGV4dFByaW1hcnksCiAgICBzdXJmYWNlVmFyaWFudCA9IENvdmFTdXJmYWNlRWxldmF0ZWQsCiAgICBvblN1cmZhY2VWYXJpYW50ID0gQ292YVRleHRTZWNvbmRhcnksCiAgICBvdXRsaW5lID0gQ292YUJvcmRlciwKICAgIGVycm9yID0gQ292YURhbmdlcgopCgpAQ29tcG9zYWJsZQpmdW4gQ292YVRoZW1lKGNvbnRlbnQ6IEBDb21wb3NhYmxlICgpIC0+IFVuaXQpIHsKICAgIE1hdGVyaWFsVGhlbWUoCiAgICAgICAgY29sb3JTY2hlbWUgPSBDb3ZhRGFya0NvbG9ycywKICAgICAgICBjb250ZW50ID0gY29udGVudAogICAgKQp9Cg==
+package com.cova.esencial.ui.theme
+
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.darkColorScheme
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.graphics.Color
+
+// COVA 2.0 — Diseño neón profesional: fondo azul noche profundo,
+// verde neón como color principal y cian neón como acento.
+val CovaBgDark = Color(0xFF04070C)
+val CovaSurfaceDark = Color(0xFF0A1210)
+val CovaSurfaceElevated = Color(0xFF101F19)
+val CovaGreenPrimary = Color(0xFF00FF9D)
+val CovaGreenDark = Color(0xFF0B3D2A)
+val CovaNeonCyan = Color(0xFF00E5FF)
+val CovaNeonBorder = Color(0xFF1E5C46)
+val CovaTextPrimary = Color(0xFFF2FFF9)
+val CovaTextSecondary = Color(0xFF8FB8A8)
+val CovaBorder = Color(0xFF1E5C46)
+val CovaDanger = Color(0xFFFF4D5E)
+
+private val CovaDarkColors = darkColorScheme(
+    primary = CovaGreenPrimary,
+    onPrimary = Color(0xFF02120A),
+    primaryContainer = CovaGreenDark,
+    onPrimaryContainer = CovaTextPrimary,
+    secondary = CovaNeonCyan,
+    onSecondary = Color(0xFF02141A),
+    background = CovaBgDark,
+    onBackground = CovaTextPrimary,
+    surface = CovaSurfaceDark,
+    onSurface = CovaTextPrimary,
+    surfaceVariant = CovaSurfaceElevated,
+    onSurfaceVariant = CovaTextSecondary,
+    outline = CovaBorder,
+    error = CovaDanger
+)
+
+@Composable
+fun CovaTheme(content: @Composable () -> Unit) {
+    MaterialTheme(
+        colorScheme = CovaDarkColors,
+        content = content
+    )
+}
