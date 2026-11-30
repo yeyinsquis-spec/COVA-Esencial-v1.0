@@ -1,1 +1,225 @@
-cGFja2FnZSBjb20uY292YS5lc2VuY2lhbC52aWV3bW9kZWwKCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUuVmlld01vZGVsCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUuVmlld01vZGVsUHJvdmlkZXIKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS52aWV3TW9kZWxTY29wZQppbXBvcnQgY29tLmNvdmEuZXNlbmNpYWwuZGF0YS5sb2NhbC5lbnRpdGllcy4qCmltcG9ydCBjb20uY292YS5lc2VuY2lhbC5kYXRhLnJlcG9zaXRvcnkuQ292YVJlcG9zaXRvcnkKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LioKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKCmRhdGEgY2xhc3MgQ292YVVpU3RhdGUoCiAgICB2YWwgY2FzZXRhczogTGlzdDxDYXNldGFFbnRpdHk+ID0gZW1wdHlMaXN0KCksCiAgICB2YWwgY2FzZXRhQWN0aXZhOiBDYXNldGFFbnRpdHk/ID0gbnVsbCwKICAgIHZhbCBjb25zaWduYXM6IExpc3Q8Q29uc2lnbmFFbnRpdHk+ID0gZW1wdHlMaXN0KCksCiAgICB2YWwgcGxhbnRpbGxhc1JlY29ycmlkbzogTGlzdDxQbGFudGlsbGFSZWNvcnJpZG9FbnRpdHk+ID0gZW1wdHlMaXN0KCksCiAgICB2YWwgcmVjb3JyaWRvczogTGlzdDxSZWNvcnJpZG9FbnRpdHk+ID0gZW1wdHlMaXN0KCksCiAgICB2YWwgcmVwb3J0ZXM6IExpc3Q8UmVwb3J0ZUVudGl0eT4gPSBlbXB0eUxpc3QoKSwKICAgIHZhbCBkZXN0aW5hdGFyaW9zOiBMaXN0PERlc3RpbmF0YXJpb0VudGl0eT4gPSBlbXB0eUxpc3QoKSwKICAgIHZhbCBkaXN0cmlidWNpb25lczogTGlzdDxEaXN0cmlidWNpb25FbnRpdHk+ID0gZW1wdHlMaXN0KCksCiAgICB2YWwgY29uZmlndXJhY2lvbjogQ29uZmlndXJhY2lvbkVudGl0eSA9IENvbmZpZ3VyYWNpb25FbnRpdHkoKSwKICAgIHZhbCBtZW5zYWplRXN0YWRvOiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhbCBlc0Vycm9yOiBCb29sZWFuID0gZmFsc2UKKQoKY2xhc3MgQ292YVZpZXdNb2RlbChwcml2YXRlIHZhbCByZXBvc2l0b3J5OiBDb3ZhUmVwb3NpdG9yeSkgOiBWaWV3TW9kZWwoKSB7CgogICAgcHJpdmF0ZSB2YWwgX21lbnNhamUgPSBNdXRhYmxlU3RhdGVGbG93PFBhaXI8U3RyaW5nLCBCb29sZWFuPj8+KG51bGwpCgogICAgdmFsIHVpU3RhdGU6IFN0YXRlRmxvdzxDb3ZhVWlTdGF0ZT4gPSBjb21iaW5lKAogICAgICAgIHJlcG9zaXRvcnkuY2FzZXRhcywKICAgICAgICByZXBvc2l0b3J5LmNvbnNpZ25hcywKICAgICAgICByZXBvc2l0b3J5LnBsYW50aWxsYXNSZWNvcnJpZG8sCiAgICAgICAgcmVwb3NpdG9yeS5yZWNvcnJpZG9zLAogICAgICAgIHJlcG9zaXRvcnkucmVwb3J0ZXMsCiAgICAgICAgcmVwb3NpdG9yeS5kZXN0aW5hdGFyaW9zLAogICAgICAgIHJlcG9zaXRvcnkuZGlzdHJpYnVjaW9uZXMsCiAgICAgICAgcmVwb3NpdG9yeS5jb25maWd1cmFjaW9uLAogICAgICAgIF9tZW5zYWplCiAgICApIHsgdmFsdWVzIC0+CiAgICAgICAgQFN1cHByZXNzKCJVTkNIRUNLRURfQ0FTVCIpCiAgICAgICAgdmFsIGNhc2V0YXMgPSB2YWx1ZXNbMF0gYXMgTGlzdDxDYXNldGFFbnRpdHk+CiAgICAgICAgQFN1cHByZXNzKCJVTkNIRUNLRURfQ0FTVCIpCiAgICAgICAgdmFsIGNvbnNpZ25hcyA9IHZhbHVlc1sxXSBhcyBMaXN0PENvbnNpZ25hRW50aXR5PgogICAgICAgIEBTdXBwcmVzcygiVU5DSEVDS0VEX0NBU1QiKQogICAgICAgIHZhbCBwbGFudGlsbGFzID0gdmFsdWVzWzJdIGFzIExpc3Q8UGxhbnRpbGxhUmVjb3JyaWRvRW50aXR5PgogICAgICAgIEBTdXBwcmVzcygiVU5DSEVDS0VEX0NBU1QiKQogICAgICAgIHZhbCByZWNvcnJpZG9zID0gdmFsdWVzWzNdIGFzIExpc3Q8UmVjb3JyaWRvRW50aXR5PgogICAgICAgIEBTdXBwcmVzcygiVU5DSEVDS0VEX0NBU1QiKQogICAgICAgIHZhbCByZXBvcnRlcyA9IHZhbHVlc1s0XSBhcyBMaXN0PFJlcG9ydGVFbnRpdHk+CiAgICAgICAgQFN1cHByZXNzKCJVTkNIRUNLRURfQ0FTVCIpCiAgICAgICAgdmFsIGRlc3RpbmF0YXJpb3MgPSB2YWx1ZXNbNV0gYXMgTGlzdDxEZXN0aW5hdGFyaW9FbnRpdHk+CiAgICAgICAgQFN1cHByZXNzKCJVTkNIRUNLRURfQ0FTVCIpCiAgICAgICAgdmFsIGRpc3RyaWJ1Y2lvbmVzID0gdmFsdWVzWzZdIGFzIExpc3Q8RGlzdHJpYnVjaW9uRW50aXR5PgogICAgICAgIHZhbCBjb25maWcgPSAodmFsdWVzWzddIGFzIENvbmZpZ3VyYWNpb25FbnRpdHk/KSA/OiBDb25maWd1cmFjaW9uRW50aXR5KCkKICAgICAgICBAU3VwcHJlc3MoIlVOQ0hFQ0tFRF9DQVNUIikKICAgICAgICB2YWwgbXNnID0gdmFsdWVzWzhdIGFzIFBhaXI8U3RyaW5nLCBCb29sZWFuPj8KCiAgICAgICAgdmFsIGNhc2V0YUFjdGl2YSA9IGNhc2V0YXMuZmlyc3RPck51bGwgeyBpdC5jb2RpZ28gPT0gY29uZmlnLmNhc2V0YVNlbGVjY2lvbmFkYUNvZGlnbyB9CiAgICAgICAgICAgID86IGNhc2V0YXMuZmlyc3RPck51bGwoKQoKICAgICAgICBDb3ZhVWlTdGF0ZSgKICAgICAgICAgICAgY2FzZXRhcyA9IGNhc2V0YXMsCiAgICAgICAgICAgIGNhc2V0YUFjdGl2YSA9IGNhc2V0YUFjdGl2YSwKICAgICAgICAgICAgY29uc2lnbmFzID0gY29uc2lnbmFzLAogICAgICAgICAgICBwbGFudGlsbGFzUmVjb3JyaWRvID0gcGxhbnRpbGxhcywKICAgICAgICAgICAgcmVjb3JyaWRvcyA9IHJlY29ycmlkb3MsCiAgICAgICAgICAgIHJlcG9ydGVzID0gcmVwb3J0ZXMsCiAgICAgICAgICAgIGRlc3RpbmF0YXJpb3MgPSBkZXN0aW5hdGFyaW9zLAogICAgICAgICAgICBkaXN0cmlidWNpb25lcyA9IGRpc3RyaWJ1Y2lvbmVzLAogICAgICAgICAgICBjb25maWd1cmFjaW9uID0gY29uZmlnLAogICAgICAgICAgICBtZW5zYWplRXN0YWRvID0gbXNnPy5maXJzdCwKICAgICAgICAgICAgZXNFcnJvciA9IG1zZz8uc2Vjb25kID86IGZhbHNlCiAgICAgICAgKQogICAgfS5zdGF0ZUluKAogICAgICAgIHNjb3BlID0gdmlld01vZGVsU2NvcGUsCiAgICAgICAgc3RhcnRlZCA9IFNoYXJpbmdTdGFydGVkLldoaWxlU3Vic2NyaWJlZCg1MDAwKSwKICAgICAgICBpbml0aWFsVmFsdWUgPSBDb3ZhVWlTdGF0ZSgpCiAgICApCgogICAgaW5pdCB7CiAgICAgICAgdmlld01vZGVsU2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgcmVwb3NpdG9yeS5lbnN1cmVJbml0aWFsRGF0YUxvYWRlZCgpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBsaW1waWFyTWVuc2FqZSgpIHsKICAgICAgICBfbWVuc2FqZS52YWx1ZSA9IG51bGwKICAgIH0KCiAgICBmdW4gbW9zdHJhck1lbnNhamUodGV4dG86IFN0cmluZywgZXJyb3I6IEJvb2xlYW4gPSBmYWxzZSkgewogICAgICAgIF9tZW5zYWplLnZhbHVlID0gdGV4dG8gdG8gZXJyb3IKICAgIH0KCiAgICBmdW4gc2VsZWNjaW9uYXJDYXNldGEoY29kaWdvOiBTdHJpbmcpIHsKICAgICAgICB2aWV3TW9kZWxTY29wZS5sYXVuY2ggewogICAgICAgICAgICByZXBvc2l0b3J5LnNlbGVjY2lvbmFyQ2FzZXRhKGNvZGlnbykKICAgICAgICB9CiAgICB9CgogICAgZnVuIGd1YXJkYXJQcmVmZXJlbmNpYXMobm9tYnJlR3VhcmRpYTogU3RyaW5nLCB0dXJubzogU3RyaW5nKSB7CiAgICAgICAgdmlld01vZGVsU2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgcmVwb3NpdG9yeS5hY3R1YWxpemFyUHJlZmVyZW5jaWFzKG5vbWJyZUd1YXJkaWEsIHR1cm5vKQogICAgICAgICAgICBtb3N0cmFyTWVuc2FqZSgiUHJlZmVyZW5jaWFzIGd1YXJkYWRhcyBjb3JyZWN0YW1lbnRlLiIpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBndWFyZGFyQ2FzZXRhKGNvZGlnbzogU3RyaW5nLCBub21icmU6IFN0cmluZywgbW9kdWxvczogU3RyaW5nKSB7CiAgICAgICAgdmlld01vZGVsU2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgcmVwb3NpdG9yeS5ndWFyZGFyQ2FzZXRhKGNvZGlnbywgbm9tYnJlLCBtb2R1bG9zKQogICAgICAgICAgICAgICAgLm9uU3VjY2VzcyB7IG1vc3RyYXJNZW5zYWplKCJDYXNldGEgZ3VhcmRhZGEgY29ycmVjdGFtZW50ZS4iKSB9CiAgICAgICAgICAgICAgICAub25GYWlsdXJlIHsgbW9zdHJhck1lbnNhamUoaXQubWVzc2FnZSA/OiAiRXJyb3IgYWwgZ3VhcmRhciBjYXNldGEuIiwgZXJyb3IgPSB0cnVlKSB9CiAgICAgICAgfQogICAgfQoKICAgIGZ1biBlbGltaW5hckNhc2V0YShjYXNldGE6IENhc2V0YUVudGl0eSkgewogICAgICAgIHZpZXdNb2RlbFNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgIHJlcG9zaXRvcnkuZWxpbWluYXJDYXNldGEoY2FzZXRhKQogICAgICAgICAgICAgICAgLm9uU3VjY2VzcyB7IG1vc3RyYXJNZW5zYWplKCJDYXNldGEgZWxpbWluYWRhLiIpIH0KICAgICAgICAgICAgICAgIC5vbkZhaWx1cmUgeyBtb3N0cmFyTWVuc2FqZShpdC5tZXNzYWdlID86ICJObyBzZSBwdWRvIGVsaW1pbmFyIGxhIGNhc2V0YS4iLCBlcnJvciA9IHRydWUpIH0KICAgICAgICB9CiAgICB9CgogICAgZnVuIGd1YXJkYXJSZWNvcnJpZG8oY29udGVuaWRvOiBTdHJpbmcpIHsKICAgICAgICB2YWwgY2FzZXRhID0gdWlTdGF0ZS52YWx1ZS5jYXNldGFBY3RpdmEKICAgICAgICBpZiAoY2FzZXRhID09IG51bGwpIHsKICAgICAgICAgICAgbW9zdHJhck1lbnNhamUoIlNlbGVjY2lvbmEgdW5hIGNhc2V0YSBhbnRlcyBkZSBndWFyZGFyIGVsIHJlY29ycmlkby4iLCBlcnJvciA9IHRydWUpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICB2aWV3TW9kZWxTY29wZS5sYXVuY2ggewogICAgICAgICAgICByZXBvc2l0b3J5Lmd1YXJkYXJSZWNvcnJpZG8oY2FzZXRhLCBjb250ZW5pZG8pCiAgICAgICAgICAgICAgICAub25TdWNjZXNzIHsgbW9zdHJhck1lbnNhamUoIlJlY29ycmlkbyBndWFyZGFkbyBlbiBoaXN0b3JpYWwgbG9jYWwuIikgfQogICAgICAgICAgICAgICAgLm9uRmFpbHVyZSB7IG1vc3RyYXJNZW5zYWplKGl0Lm1lc3NhZ2UgPzogIkVycm9yIGFsIGd1YXJkYXIgcmVjb3JyaWRvLiIsIGVycm9yID0gdHJ1ZSkgfQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gZWxpbWluYXJSZWNvcnJpZG8oaWQ6IExvbmcpIHsKICAgICAgICB2aWV3TW9kZWxTY29wZS5sYXVuY2ggewogICAgICAgICAgICByZXBvc2l0b3J5LmVsaW1pbmFyUmVjb3JyaWRvKGlkKQogICAgICAgICAgICBtb3N0cmFyTWVuc2FqZSgiUmVnaXN0cm8gZGUgcmVjb3JyaWRvIGVsaW1pbmFkby4iKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gZ3VhcmRhclJlcG9ydGUoCiAgICAgICAgdGlwbzogU3RyaW5nLAogICAgICAgIGd1YXJkaWFOb21icmU6IFN0cmluZywKICAgICAgICB0dXJubzogU3RyaW5nLAogICAgICAgIGNvbnRlbmlkb0Zvcm1hdGVhZG86IFN0cmluZywKICAgICAgICB0ZXh0b09yaWdpbmFsOiBTdHJpbmcgPSAiIiwKICAgICAgICB1YmljYWNpb246IFN0cmluZyA9ICIiCiAgICApIHsKICAgICAgICB2YWwgY2FzZXRhID0gdWlTdGF0ZS52YWx1ZS5jYXNldGFBY3RpdmEKICAgICAgICBpZiAoY2FzZXRhID09IG51bGwpIHsKICAgICAgICAgICAgbW9zdHJhck1lbnNhamUoIlNlbGVjY2lvbmEgdW5hIGNhc2V0YSBhbnRlcyBkZSBndWFyZGFyIGVsIHJlcG9ydGUuIiwgZXJyb3IgPSB0cnVlKQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgdmlld01vZGVsU2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgcmVwb3NpdG9yeS5ndWFyZGFyUmVwb3J0ZSh0aXBvLCBjYXNldGEsIGd1YXJkaWFOb21icmUsIHR1cm5vLCBjb250ZW5pZG9Gb3JtYXRlYWRvLCB0ZXh0b09yaWdpbmFsLCB1YmljYWNpb24pCiAgICAgICAgICAgICAgICAub25TdWNjZXNzIHsgbW9zdHJhck1lbnNhamUoIlJlcG9ydGUgZ3VhcmRhZG8gZW4gZWwgZGlzcG9zaXRpdm8uIikgfQogICAgICAgICAgICAgICAgLm9uRmFpbHVyZSB7IG1vc3RyYXJNZW5zYWplKGl0Lm1lc3NhZ2UgPzogIkVycm9yIGFsIGd1YXJkYXIgcmVwb3J0ZS4iLCBlcnJvciA9IHRydWUpIH0KICAgICAgICB9CiAgICB9CgogICAgLy8gLS0tLS0tLS0tLSBDT1ZBIDIuMDogRGlzdHJpYnVjacOzbiAtLS0tLS0tLS0tCgogICAgZnVuIGd1YXJkYXJEZXN0aW5hdGFyaW8obm9tYnJlOiBTdHJpbmcsIHJlY2liZVJ1dGluYXJpb3M6IEJvb2xlYW4sIHJlY2liZURlbGljYWRvczogQm9vbGVhbikgewogICAgICAgIHZpZXdNb2RlbFNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgIHJlcG9zaXRvcnkuZ3VhcmRhckRlc3RpbmF0YXJpbyhub21icmUsIHJlY2liZVJ1dGluYXJpb3MsIHJlY2liZURlbGljYWRvcykKICAgICAgICAgICAgICAgIC5vblN1Y2Nlc3MgeyBtb3N0cmFyTWVuc2FqZSgiRGVzdGluYXRhcmlvIGFncmVnYWRvLiIpIH0KICAgICAgICAgICAgICAgIC5vbkZhaWx1cmUgeyBtb3N0cmFyTWVuc2FqZShpdC5tZXNzYWdlID86ICJFcnJvciBhbCBndWFyZGFyIGRlc3RpbmF0YXJpby4iLCBlcnJvciA9IHRydWUpIH0KICAgICAgICB9CiAgICB9CgogICAgZnVuIGVsaW1pbmFyRGVzdGluYXRhcmlvKGlkOiBMb25nKSB7CiAgICAgICAgdmlld01vZGVsU2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgcmVwb3NpdG9yeS5lbGltaW5hckRlc3RpbmF0YXJpbyhpZCkKICAgICAgICAgICAgbW9zdHJhck1lbnNhamUoIkRlc3RpbmF0YXJpbyBlbGltaW5hZG8uIikKICAgICAgICB9CiAgICB9CgogICAgZnVuIHJlZ2lzdHJhckRpc3RyaWJ1Y2lvbih0aXBvUmVwb3J0ZTogU3RyaW5nLCBkZXN0aW5hdGFyaW9Ob21icmU6IFN0cmluZywgbWVuc2FqZTogU3RyaW5nKSB7CiAgICAgICAgdmlld01vZGVsU2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgcmVwb3NpdG9yeS5yZWdpc3RyYXJEaXN0cmlidWNpb24odGlwb1JlcG9ydGUsIGRlc3RpbmF0YXJpb05vbWJyZSwgbWVuc2FqZSkKICAgICAgICAgICAgICAgIC5vblN1Y2Nlc3MgeyBtb3N0cmFyTWVuc2FqZSgiRGlzdHJpYnVjacOzbiByZWdpc3RyYWRhIGNvbW8gUFJFUEFSQURBLiBDb25mw61ybWFsYSBjb21vIGVudmlhZGEgY3VhbmRvIGVsIG1lbnNhamUgc2FsZ2EuIikgfQogICAgICAgICAgICAgICAgLm9uRmFpbHVyZSB7IG1vc3RyYXJNZW5zYWplKGl0Lm1lc3NhZ2UgPzogIkVycm9yIGFsIHJlZ2lzdHJhciBsYSBkaXN0cmlidWNpw7NuLiIsIGVycm9yID0gdHJ1ZSkgfQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gYWN0dWFsaXphckVzdGFkb0Rpc3RyaWJ1Y2lvbihpZDogTG9uZywgZXN0YWRvOiBTdHJpbmcpIHsKICAgICAgICB2aWV3TW9kZWxTY29wZS5sYXVuY2ggewogICAgICAgICAgICByZXBvc2l0b3J5LmFjdHVhbGl6YXJFc3RhZG9EaXN0cmlidWNpb24oaWQsIGVzdGFkbykKICAgICAgICAgICAgbW9zdHJhck1lbnNhamUoIkVzdGFkbyBkZSBkaXN0cmlidWNpw7NuIGFjdHVhbGl6YWRvOiAkZXN0YWRvLiIpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBlbGltaW5hckRpc3RyaWJ1Y2lvbihpZDogTG9uZykgewogICAgICAgIHZpZXdNb2RlbFNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgIHJlcG9zaXRvcnkuZWxpbWluYXJEaXN0cmlidWNpb24oaWQpCiAgICAgICAgICAgIG1vc3RyYXJNZW5zYWplKCJSZWdpc3RybyBkZSBkaXN0cmlidWNpw7NuIGVsaW1pbmFkby4iKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gZWxpbWluYXJSZXBvcnRlKGlkOiBMb25nKSB7CiAgICAgICAgdmlld01vZGVsU2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgcmVwb3NpdG9yeS5lbGltaW5hclJlcG9ydGUoaWQpCiAgICAgICAgICAgIG1vc3RyYXJNZW5zYWplKCJSZXBvcnRlIGVsaW1pbmFkbyBkZWwgaGlzdG9yaWFsLiIpCiAgICAgICAgfQogICAgfQoKICAgIHN1c3BlbmQgZnVuIGdlbmVyYXJKc29uUmVzcGFsZG8oKTogU3RyaW5nID0gcmVwb3NpdG9yeS5leHBvcnRhclJlc3BhbGRvSnNvbigpCgogICAgZnVuIGltcG9ydGFySnNvblJlc3BhbGRvKGpzb25UZXh0OiBTdHJpbmcpIHsKICAgICAgICB2aWV3TW9kZWxTY29wZS5sYXVuY2ggewogICAgICAgICAgICByZXBvc2l0b3J5LmltcG9ydGFyUmVzcGFsZG9Kc29uKGpzb25UZXh0KQogICAgICAgICAgICAgICAgLm9uU3VjY2VzcyB7IG1vc3RyYXJNZW5zYWplKGl0LCBlcnJvciA9IGZhbHNlKSB9CiAgICAgICAgICAgICAgICAub25GYWlsdXJlIHsgbW9zdHJhck1lbnNhamUoaXQubWVzc2FnZSA/OiAiRXJyb3IgYWwgaW1wb3J0YXIgcmVzcGFsZG8uIiwgZXJyb3IgPSB0cnVlKSB9CiAgICAgICAgfQogICAgfQoKICAgIGNsYXNzIEZhY3RvcnkocHJpdmF0ZSB2YWwgcmVwb3NpdG9yeTogQ292YVJlcG9zaXRvcnkpIDogVmlld01vZGVsUHJvdmlkZXIuRmFjdG9yeSB7CiAgICAgICAgQFN1cHByZXNzKCJVTkNIRUNLRURfQ0FTVCIpCiAgICAgICAgb3ZlcnJpZGUgZnVuIDxUIDogVmlld01vZGVsPiBjcmVhdGUobW9kZWxDbGFzczogQ2xhc3M8VD4pOiBUIHsKICAgICAgICAgICAgcmV0dXJuIENvdmFWaWV3TW9kZWwocmVwb3NpdG9yeSkgYXMgVAogICAgICAgIH0KICAgIH0KfQo=
+package com.cova.esencial.viewmodel
+
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.ViewModelProvider
+import androidx.lifecycle.viewModelScope
+import com.cova.esencial.data.local.entities.*
+import com.cova.esencial.data.repository.CovaRepository
+import kotlinx.coroutines.flow.*
+import kotlinx.coroutines.launch
+
+data class CovaUiState(
+    val casetas: List<CasetaEntity> = emptyList(),
+    val casetaActiva: CasetaEntity? = null,
+    val consignas: List<ConsignaEntity> = emptyList(),
+    val plantillasRecorrido: List<PlantillaRecorridoEntity> = emptyList(),
+    val recorridos: List<RecorridoEntity> = emptyList(),
+    val reportes: List<ReporteEntity> = emptyList(),
+    val destinatarios: List<DestinatarioEntity> = emptyList(),
+    val distribuciones: List<DistribucionEntity> = emptyList(),
+    val configuracion: ConfiguracionEntity = ConfiguracionEntity(),
+    val mensajeEstado: String? = null,
+    val esError: Boolean = false
+)
+
+class CovaViewModel(private val repository: CovaRepository) : ViewModel() {
+
+    private val _mensaje = MutableStateFlow<Pair<String, Boolean>?>(null)
+
+    val uiState: StateFlow<CovaUiState> = combine(
+        repository.casetas,
+        repository.consignas,
+        repository.plantillasRecorrido,
+        repository.recorridos,
+        repository.reportes,
+        repository.destinatarios,
+        repository.distribuciones,
+        repository.configuracion,
+        _mensaje
+    ) { values ->
+        @Suppress("UNCHECKED_CAST")
+        val casetas = values[0] as List<CasetaEntity>
+        @Suppress("UNCHECKED_CAST")
+        val consignas = values[1] as List<ConsignaEntity>
+        @Suppress("UNCHECKED_CAST")
+        val plantillas = values[2] as List<PlantillaRecorridoEntity>
+        @Suppress("UNCHECKED_CAST")
+        val recorridos = values[3] as List<RecorridoEntity>
+        @Suppress("UNCHECKED_CAST")
+        val reportes = values[4] as List<ReporteEntity>
+        @Suppress("UNCHECKED_CAST")
+        val destinatarios = values[5] as List<DestinatarioEntity>
+        @Suppress("UNCHECKED_CAST")
+        val distribuciones = values[6] as List<DistribucionEntity>
+        val config = (values[7] as ConfiguracionEntity?) ?: ConfiguracionEntity()
+        @Suppress("UNCHECKED_CAST")
+        val msg = values[8] as Pair<String, Boolean>?
+
+        val casetaActiva = casetas.firstOrNull { it.codigo == config.casetaSeleccionadaCodigo }
+            ?: casetas.firstOrNull()
+
+        CovaUiState(
+            casetas = casetas,
+            casetaActiva = casetaActiva,
+            consignas = consignas,
+            plantillasRecorrido = plantillas,
+            recorridos = recorridos,
+            reportes = reportes,
+            destinatarios = destinatarios,
+            distribuciones = distribuciones,
+            configuracion = config,
+            mensajeEstado = msg?.first,
+            esError = msg?.second ?: false
+        )
+    }.stateIn(
+        scope = viewModelScope,
+        started = SharingStarted.WhileSubscribed(5000),
+        initialValue = CovaUiState()
+    )
+
+    init {
+        viewModelScope.launch {
+            repository.ensureInitialDataLoaded()
+        }
+    }
+
+    fun limpiarMensaje() {
+        _mensaje.value = null
+    }
+
+    fun mostrarMensaje(texto: String, error: Boolean = false) {
+        _mensaje.value = texto to error
+    }
+
+    fun seleccionarCaseta(codigo: String) {
+        viewModelScope.launch {
+            repository.seleccionarCaseta(codigo)
+        }
+    }
+
+    fun guardarPreferencias(nombreGuardia: String, turno: String) {
+        viewModelScope.launch {
+            repository.actualizarPreferencias(nombreGuardia, turno)
+            mostrarMensaje("Preferencias guardadas correctamente.")
+        }
+    }
+
+    fun guardarCaseta(codigo: String, nombre: String, modulos: String) {
+        viewModelScope.launch {
+            repository.guardarCaseta(codigo, nombre, modulos)
+                .onSuccess { mostrarMensaje("Caseta guardada correctamente.") }
+                .onFailure { mostrarMensaje(it.message ?: "Error al guardar caseta.", error = true) }
+        }
+    }
+
+    fun eliminarCaseta(caseta: CasetaEntity) {
+        viewModelScope.launch {
+            repository.eliminarCaseta(caseta)
+                .onSuccess { mostrarMensaje("Caseta eliminada.") }
+                .onFailure { mostrarMensaje(it.message ?: "No se pudo eliminar la caseta.", error = true) }
+        }
+    }
+
+    fun guardarRecorrido(contenido: String) {
+        val caseta = uiState.value.casetaActiva
+        if (caseta == null) {
+            mostrarMensaje("Selecciona una caseta antes de guardar el recorrido.", error = true)
+            return
+        }
+        viewModelScope.launch {
+            repository.guardarRecorrido(caseta, contenido)
+                .onSuccess { mostrarMensaje("Recorrido guardado en historial local.") }
+                .onFailure { mostrarMensaje(it.message ?: "Error al guardar recorrido.", error = true) }
+        }
+    }
+
+    fun eliminarRecorrido(id: Long) {
+        viewModelScope.launch {
+            repository.eliminarRecorrido(id)
+            mostrarMensaje("Registro de recorrido eliminado.")
+        }
+    }
+
+    fun guardarReporte(
+        tipo: String,
+        guardiaNombre: String,
+        turno: String,
+        contenidoFormateado: String,
+        textoOriginal: String = "",
+        ubicacion: String = ""
+    ) {
+        val caseta = uiState.value.casetaActiva
+        if (caseta == null) {
+            mostrarMensaje("Selecciona una caseta antes de guardar el reporte.", error = true)
+            return
+        }
+        viewModelScope.launch {
+            repository.guardarReporte(tipo, caseta, guardiaNombre, turno, contenidoFormateado, textoOriginal, ubicacion)
+                .onSuccess { mostrarMensaje("Reporte guardado en el dispositivo.") }
+                .onFailure { mostrarMensaje(it.message ?: "Error al guardar reporte.", error = true) }
+        }
+    }
+
+    // ---------- COVA 2.0: Distribución ----------
+
+    fun guardarDestinatario(nombre: String, recibeRutinarios: Boolean, recibeDelicados: Boolean) {
+        viewModelScope.launch {
+            repository.guardarDestinatario(nombre, recibeRutinarios, recibeDelicados)
+                .onSuccess { mostrarMensaje("Destinatario agregado.") }
+                .onFailure { mostrarMensaje(it.message ?: "Error al guardar destinatario.", error = true) }
+        }
+    }
+
+    fun eliminarDestinatario(id: Long) {
+        viewModelScope.launch {
+            repository.eliminarDestinatario(id)
+            mostrarMensaje("Destinatario eliminado.")
+        }
+    }
+
+    fun registrarDistribucion(tipoReporte: String, destinatarioNombre: String, mensaje: String) {
+        viewModelScope.launch {
+            repository.registrarDistribucion(tipoReporte, destinatarioNombre, mensaje)
+                .onSuccess { mostrarMensaje("Distribución registrada como PREPARADA. Confírmala como enviada cuando el mensaje salga.") }
+                .onFailure { mostrarMensaje(it.message ?: "Error al registrar la distribución.", error = true) }
+        }
+    }
+
+    fun actualizarEstadoDistribucion(id: Long, estado: String) {
+        viewModelScope.launch {
+            repository.actualizarEstadoDistribucion(id, estado)
+            mostrarMensaje("Estado de distribución actualizado: $estado.")
+        }
+    }
+
+    fun eliminarDistribucion(id: Long) {
+        viewModelScope.launch {
+            repository.eliminarDistribucion(id)
+            mostrarMensaje("Registro de distribución eliminado.")
+        }
+    }
+
+    fun eliminarReporte(id: Long) {
+        viewModelScope.launch {
+            repository.eliminarReporte(id)
+            mostrarMensaje("Reporte eliminado del historial.")
+        }
+    }
+
+    suspend fun generarJsonRespaldo(): String = repository.exportarRespaldoJson()
+
+    fun importarJsonRespaldo(jsonText: String) {
+        viewModelScope.launch {
+            repository.importarRespaldoJson(jsonText)
+                .onSuccess { mostrarMensaje(it, error = false) }
+                .onFailure { mostrarMensaje(it.message ?: "Error al importar respaldo.", error = true) }
+        }
+    }
+
+    class Factory(private val repository: CovaRepository) : ViewModelProvider.Factory {
+        @Suppress("UNCHECKED_CAST")
+        override fun <T : ViewModel> create(modelClass: Class<T>): T {
+            return CovaViewModel(repository) as T
+        }
+    }
+}
