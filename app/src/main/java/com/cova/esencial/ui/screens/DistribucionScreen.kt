@@ -1,1 +1,246 @@
-cGFja2FnZSBjb20uY292YS5lc2VuY2lhbC51aS5zY3JlZW5zCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLkJvcmRlclN0cm9rZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC4qCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ucmVtZW1iZXJTY3JvbGxTdGF0ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnNoYXBlLlJvdW5kZWRDb3JuZXJTaGFwZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnZlcnRpY2FsU2Nyb2xsCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsLmljb25zLkljb25zCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsLmljb25zLmF1dG9taXJyb3JlZC5maWxsZWQuU2VuZAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbC5pY29ucy5maWxsZWQuQWRkCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsLmljb25zLmZpbGxlZC5DaGVjawppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbC5pY29ucy5maWxsZWQuQ29udGVudENvcHkKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwuaWNvbnMuZmlsbGVkLkRlbGV0ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuKgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLioKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLkxvY2FsQ29udGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LmZvbnQuRm9udFdlaWdodAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuc3AKaW1wb3J0IGNvbS5jb3ZhLmVzZW5jaWFsLmRhdGEubG9jYWwuZW50aXRpZXMuRGlzdHJpYnVjaW9uRW50aXR5CmltcG9ydCBjb20uY292YS5lc2VuY2lhbC5kYXRhLnRlbXBsYXRlcy5UaXBvUmVwb3J0ZQppbXBvcnQgY29tLmNvdmEuZXNlbmNpYWwudWkuY29tcG9uZW50cy5Db25maXJtYWNpb25Cb3JyYWRvRGlhbG9nCmltcG9ydCBjb20uY292YS5lc2VuY2lhbC51aS5jb21wb25lbnRzLkNvdmFTdWJTY3JlZW5Ub3BCYXIKaW1wb3J0IGNvbS5jb3ZhLmVzZW5jaWFsLnVpLmNvbXBvbmVudHMuYWJyaXJXaGF0c0FwcAppbXBvcnQgY29tLmNvdmEuZXNlbmNpYWwudWkuY29tcG9uZW50cy5jb3BpYXJBbFBvcnRhcGFwZWxlcwppbXBvcnQgY29tLmNvdmEuZXNlbmNpYWwudWkudGhlbWUuKgppbXBvcnQgY29tLmNvdmEuZXNlbmNpYWwudmlld21vZGVsLkNvdmFVaVN0YXRlCgovKioKICogQ09WQSAyLjAg4oCUIE3Ds2R1bG8gRElTVFJJQlVDScOTTi4KICogRGlyZWN0b3JpbyBkZSBkZXN0aW5hdGFyaW9zIGNvbiBuaXZlbGVzIChydXRpbmFyaW9zIC8gZGVsaWNhZG9zKSBlCiAqIGhpc3RvcmlhbCBkZSBtZW5zYWplcyBwcmVwYXJhZG9zLiBVbiBtZW5zYWplIHNvbG8gcGFzYSBhIEVOVklBRE8gY3VhbmRvCiAqIGVsIHVzdWFyaW8gbG8gY29uZmlybWEgYXF1w607IGFicmlyIFdoYXRzQXBwIG5vIGN1ZW50YSBjb21vIGVudsOtby4KICovCkBDb21wb3NhYmxlCmZ1biBEaXN0cmlidWNpb25TY3JlZW4oCiAgICB1aVN0YXRlOiBDb3ZhVWlTdGF0ZSwKICAgIG9uR3VhcmRhckRlc3RpbmF0YXJpbzogKFN0cmluZywgQm9vbGVhbiwgQm9vbGVhbikgLT4gVW5pdCwKICAgIG9uRWxpbWluYXJEZXN0aW5hdGFyaW86IChMb25nKSAtPiBVbml0LAogICAgb25BY3R1YWxpemFyRXN0YWRvRGlzdHJpYnVjaW9uOiAoTG9uZywgU3RyaW5nKSAtPiBVbml0LAogICAgb25FbGltaW5hckRpc3RyaWJ1Y2lvbjogKExvbmcpIC0+IFVuaXQsCiAgICBvbk1vc3RyYXJNZW5zYWplOiAoU3RyaW5nLCBCb29sZWFuKSAtPiBVbml0LAogICAgb25CYWNrOiAoKSAtPiBVbml0CikgewogICAgdmFsIGNvbnRleHQgPSBMb2NhbENvbnRleHQuY3VycmVudAoKICAgIHZhciBudWV2b05vbWJyZSBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mKCIiKSB9CiAgICB2YXIgbnVldm9SdXRpbmFyaW9zIGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2YodHJ1ZSkgfQogICAgdmFyIG51ZXZvRGVsaWNhZG9zIGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2YoZmFsc2UpIH0KICAgIHZhciBkaXN0cmlidWNpb25BRWxpbWluYXIgYnkgcmVtZW1iZXIgeyBtdXRhYmxlU3RhdGVPZjxEaXN0cmlidWNpb25FbnRpdHk/PihudWxsKSB9CgogICAgaWYgKGRpc3RyaWJ1Y2lvbkFFbGltaW5hciAhPSBudWxsKSB7CiAgICAgICAgQ29uZmlybWFjaW9uQm9ycmFkb0RpYWxvZygKICAgICAgICAgICAgdGl0dWxvID0gIkVsaW1pbmFyIHJlZ2lzdHJvIiwKICAgICAgICAgICAgbWVuc2FqZSA9ICLCv0Rlc2VhcyBlbGltaW5hciBlc3RlIHJlZ2lzdHJvIGRlbCBoaXN0b3JpYWwgZGUgZGlzdHJpYnVjacOzbj8iLAogICAgICAgICAgICBvbkNvbmZpcm1hciA9IHsKICAgICAgICAgICAgICAgIG9uRWxpbWluYXJEaXN0cmlidWNpb24oZGlzdHJpYnVjaW9uQUVsaW1pbmFyISEuaWQpCiAgICAgICAgICAgICAgICBkaXN0cmlidWNpb25BRWxpbWluYXIgPSBudWxsCiAgICAgICAgICAgIH0sCiAgICAgICAgICAgIG9uQ2FuY2VsYXIgPSB7IGRpc3RyaWJ1Y2lvbkFFbGltaW5hciA9IG51bGwgfQogICAgICAgICkKICAgIH0KCiAgICBTY2FmZm9sZCgKICAgICAgICBjb250YWluZXJDb2xvciA9IENvdmFCZ0RhcmssCiAgICAgICAgdG9wQmFyID0gewogICAgICAgICAgICBDb3ZhU3ViU2NyZWVuVG9wQmFyKAogICAgICAgICAgICAgICAgdGl0dWxvID0gIkRJU1RSSUJVQ0nDk04iLAogICAgICAgICAgICAgICAgc3VidGl0dWxvID0gIldoYXRzQXBwIMK3IE5pdmVsZXMgMSB5IDIgY29uIGF1dG9yaXphY2nDs24iLAogICAgICAgICAgICAgICAgb25CYWNrID0gb25CYWNrCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICApIHsgcGFkZGluZyAtPgogICAgICAgIENvbHVtbigKICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcgogICAgICAgICAgICAgICAgLmZpbGxNYXhTaXplKCkKICAgICAgICAgICAgICAgIC5wYWRkaW5nKHBhZGRpbmcpCiAgICAgICAgICAgICAgICAudmVydGljYWxTY3JvbGwocmVtZW1iZXJTY3JvbGxTdGF0ZSgpKQogICAgICAgICAgICAgICAgLnBhZGRpbmcoMTYuZHApLAogICAgICAgICAgICB2ZXJ0aWNhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoMTQuZHApCiAgICAgICAgKSB7CiAgICAgICAgICAgIFRleHQoIkRFU1RJTkFUQVJJT1MgSEFCSVRVQUxFUyIsIGZvbnRTaXplID0gMTIuc3AsIGZvbnRXZWlnaHQgPSBGb250V2VpZ2h0LkJvbGQsIGNvbG9yID0gQ292YVRleHRTZWNvbmRhcnkpCgogICAgICAgICAgICBpZiAodWlTdGF0ZS5kZXN0aW5hdGFyaW9zLmlzRW1wdHkoKSkgewogICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICAgICAiQcO6biBubyBoYXkgZGVzdGluYXRhcmlvcy4gQWdyZWdhIGVsIHByaW1lcm8gYWJham8gKGVqLiBTdXBlcnZpc29yLCBHcnVwbyBvcGVyYXRpdm8sIEFkbWluaXN0cmFjacOzbikuIiwKICAgICAgICAgICAgICAgICAgICBjb2xvciA9IENvdmFUZXh0U2Vjb25kYXJ5LCBmb250U2l6ZSA9IDEzLnNwCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICB1aVN0YXRlLmRlc3RpbmF0YXJpb3MuZm9yRWFjaCB7IGRlc3QgLT4KICAgICAgICAgICAgICAgICAgICBDYXJkKAogICAgICAgICAgICAgICAgICAgICAgICBjb2xvcnMgPSBDYXJkRGVmYXVsdHMuY2FyZENvbG9ycyhjb250YWluZXJDb2xvciA9IENvdmFTdXJmYWNlRGFyayksCiAgICAgICAgICAgICAgICAgICAgICAgIGJvcmRlciA9IEJvcmRlclN0cm9rZSgxLmRwLCBDb3ZhQm9yZGVyKSwKICAgICAgICAgICAgICAgICAgICAgICAgc2hhcGUgPSBSb3VuZGVkQ29ybmVyU2hhcGUoMTIuZHApCiAgICAgICAgICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIFJvdygKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCkucGFkZGluZygxMi5kcCksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBob3Jpem9udGFsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5TcGFjZUJldHdlZW4sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2ZXJ0aWNhbEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXJWZXJ0aWNhbGx5CiAgICAgICAgICAgICAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgQ29sdW1uKG1vZGlmaWVyID0gTW9kaWZpZXIud2VpZ2h0KDFmKSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFRleHQoZGVzdC5ub21icmUsIGNvbG9yID0gQ292YVRleHRQcmltYXJ5LCBmb250V2VpZ2h0ID0gRm9udFdlaWdodC5Cb2xkLCBmb250U2l6ZSA9IDE0LnNwKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBuaXZlbGVzID0gYnVpbGRMaXN0IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGRlc3QucmVjaWJlUnV0aW5hcmlvcykgYWRkKCJOaXZlbCAxIMK3IFJ1dGluYXJpb3MiKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAoZGVzdC5yZWNpYmVEZWxpY2Fkb3MpIGFkZCgiTml2ZWwgMiDCtyBEZWxpY2Fkb3MiKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0uam9pblRvU3RyaW5nKCIgwrcgIikKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBUZXh0KG5pdmVsZXMsIGNvbG9yID0gQ292YUdyZWVuUHJpbWFyeSwgZm9udFNpemUgPSAxMi5zcCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIEljb25CdXR0b24ob25DbGljayA9IHsgb25FbGltaW5hckRlc3RpbmF0YXJpbyhkZXN0LmlkKSB9KSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgSWNvbihJY29ucy5EZWZhdWx0LkRlbGV0ZSwgY29udGVudERlc2NyaXB0aW9uID0gIkVsaW1pbmFyIGRlc3RpbmF0YXJpbyIsIHRpbnQgPSBDb3ZhRGFuZ2VyKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CgogICAgICAgICAgICBPdXRsaW5lZFRleHRGaWVsZCgKICAgICAgICAgICAgICAgIHZhbHVlID0gbnVldm9Ob21icmUsCiAgICAgICAgICAgICAgICBvblZhbHVlQ2hhbmdlID0geyBudWV2b05vbWJyZSA9IGl0IH0sCiAgICAgICAgICAgICAgICBsYWJlbCA9IHsgVGV4dCgiTm9tYnJlIGRlbCBkZXN0aW5hdGFyaW8gbyBncnVwbyIpIH0sCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLAogICAgICAgICAgICAgICAgc2luZ2xlTGluZSA9IHRydWUKICAgICAgICAgICAgKQogICAgICAgICAgICBSb3codmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseSkgewogICAgICAgICAgICAgICAgQ2hlY2tib3goCiAgICAgICAgICAgICAgICAgICAgY2hlY2tlZCA9IG51ZXZvUnV0aW5hcmlvcywKICAgICAgICAgICAgICAgICAgICBvbkNoZWNrZWRDaGFuZ2UgPSB7IG51ZXZvUnV0aW5hcmlvcyA9IGl0IH0sCiAgICAgICAgICAgICAgICAgICAgY29sb3JzID0gQ2hlY2tib3hEZWZhdWx0cy5jb2xvcnMoY2hlY2tlZENvbG9yID0gQ292YUdyZWVuUHJpbWFyeSkKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIFRleHQoIlJlY2liZSBydXRpbmFyaW9zIChOaXZlbCAxKSIsIGNvbG9yID0gQ292YVRleHRQcmltYXJ5LCBmb250U2l6ZSA9IDEzLnNwKQogICAgICAgICAgICB9CiAgICAgICAgICAgIFJvdyh2ZXJ0aWNhbEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXJWZXJ0aWNhbGx5KSB7CiAgICAgICAgICAgICAgICBDaGVja2JveCgKICAgICAgICAgICAgICAgICAgICBjaGVja2VkID0gbnVldm9EZWxpY2Fkb3MsCiAgICAgICAgICAgICAgICAgICAgb25DaGVja2VkQ2hhbmdlID0geyBudWV2b0RlbGljYWRvcyA9IGl0IH0sCiAgICAgICAgICAgICAgICAgICAgY29sb3JzID0gQ2hlY2tib3hEZWZhdWx0cy5jb2xvcnMoY2hlY2tlZENvbG9yID0gQ292YU5lb25DeWFuKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgVGV4dCgiUmVjaWJlIGRlbGljYWRvcyAoTml2ZWwgMiwgY29uIGF1dG9yaXphY2nDs24pIiwgY29sb3IgPSBDb3ZhVGV4dFByaW1hcnksIGZvbnRTaXplID0gMTMuc3ApCiAgICAgICAgICAgIH0KICAgICAgICAgICAgQnV0dG9uKAogICAgICAgICAgICAgICAgb25DbGljayA9IHsKICAgICAgICAgICAgICAgICAgICBvbkd1YXJkYXJEZXN0aW5hdGFyaW8obnVldm9Ob21icmUsIG51ZXZvUnV0aW5hcmlvcywgbnVldm9EZWxpY2Fkb3MpCiAgICAgICAgICAgICAgICAgICAgbnVldm9Ob21icmUgPSAiIgogICAgICAgICAgICAgICAgICAgIG51ZXZvUnV0aW5hcmlvcyA9IHRydWUKICAgICAgICAgICAgICAgICAgICBudWV2b0RlbGljYWRvcyA9IGZhbHNlCiAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgY29sb3JzID0gQnV0dG9uRGVmYXVsdHMuYnV0dG9uQ29sb3JzKGNvbnRhaW5lckNvbG9yID0gQ292YUdyZWVuUHJpbWFyeSksCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLmhlaWdodCg0OC5kcCkKICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICBJY29uKEljb25zLkRlZmF1bHQuQWRkLCBjb250ZW50RGVzY3JpcHRpb24gPSBudWxsLCB0aW50ID0gQ292YUJnRGFyaykKICAgICAgICAgICAgICAgIFNwYWNlcihNb2RpZmllci53aWR0aCg2LmRwKSkKICAgICAgICAgICAgICAgIFRleHQoIkFncmVnYXIgZGVzdGluYXRhcmlvIiwgY29sb3IgPSBDb3ZhQmdEYXJrLCBmb250V2VpZ2h0ID0gRm9udFdlaWdodC5Cb2xkKQogICAgICAgICAgICB9CgogICAgICAgICAgICBIb3Jpem9udGFsRGl2aWRlcihjb2xvciA9IENvdmFCb3JkZXIpCgogICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgdGV4dCA9ICJISVNUT1JJQUwgREUgRElTVFJJQlVDScOTTiAoJHt1aVN0YXRlLmRpc3RyaWJ1Y2lvbmVzLnNpemV9KSIsCiAgICAgICAgICAgICAgICBmb250U2l6ZSA9IDEzLnNwLCBmb250V2VpZ2h0ID0gRm9udFdlaWdodC5Cb2xkLCBjb2xvciA9IENvdmFUZXh0U2Vjb25kYXJ5CiAgICAgICAgICAgICkKICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICJVbiBtZW5zYWplIHByZXBhcmFkbyBubyBlcyB1biBtZW5zYWplIGVudmlhZG8uIEN1YW5kbyBjb25maXJtZXMgZWwgZW52w61vIGVuIFdoYXRzQXBwLCBtw6FyY2FsbyBhcXXDrSBjb21vIEVOVklBRE8uIiwKICAgICAgICAgICAgICAgIGNvbG9yID0gQ292YVRleHRTZWNvbmRhcnksIGZvbnRTaXplID0gMTIuc3AKICAgICAgICAgICAgKQoKICAgICAgICAgICAgaWYgKHVpU3RhdGUuZGlzdHJpYnVjaW9uZXMuaXNFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICBUZXh0KCJUb2RhdsOtYSBubyBoYXkgbWVuc2FqZXMgZGlzdHJpYnVpZG9zLiIsIGNvbG9yID0gQ292YVRleHRTZWNvbmRhcnksIGZvbnRTaXplID0gMTMuc3ApCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICB1aVN0YXRlLmRpc3RyaWJ1Y2lvbmVzLmZvckVhY2ggeyBkaXN0IC0+CiAgICAgICAgICAgICAgICAgICAgQ2FyZCgKICAgICAgICAgICAgICAgICAgICAgICAgY29sb3JzID0gQ2FyZERlZmF1bHRzLmNhcmRDb2xvcnMoY29udGFpbmVyQ29sb3IgPSBDb3ZhU3VyZmFjZURhcmspLAogICAgICAgICAgICAgICAgICAgICAgICBib3JkZXIgPSBCb3JkZXJTdHJva2UoMS5kcCwgQ292YUJvcmRlciksCiAgICAgICAgICAgICAgICAgICAgICAgIHNoYXBlID0gUm91bmRlZENvcm5lclNoYXBlKDEyLmRwKQogICAgICAgICAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgICAgICAgICBDb2x1bW4obW9kaWZpZXIgPSBNb2RpZmllci5wYWRkaW5nKDEyLmRwKSwgdmVydGljYWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDguZHApKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBSb3coCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBob3Jpem9udGFsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5TcGFjZUJldHdlZW4sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseQogICAgICAgICAgICAgICAgICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsIHRpdHVsb1RpcG8gPSBpZiAoZGlzdC50aXBvUmVwb3J0ZSA9PSAiUkVDT1JSSURPIikgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAiUkVDT1JSSURPIgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFRpcG9SZXBvcnRlLmZyb21Db2RlKGRpc3QudGlwb1JlcG9ydGUpLnRpdHVsbwogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0ZXh0ID0gIiR0aXR1bG9UaXBvIMK3ICR7ZGlzdC5kZXN0aW5hdGFyaW9Ob21icmV9IiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBDb3ZhR3JlZW5QcmltYXJ5LCBmb250V2VpZ2h0ID0gRm9udFdlaWdodC5Cb2xkLCBmb250U2l6ZSA9IDEzLnNwLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLndlaWdodCgxZikKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGNvbG9yRXN0YWRvID0gd2hlbiAoZGlzdC5lc3RhZG8pIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIkVOVklBRE8iIC0+IENvdmFHcmVlblByaW1hcnkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIkVSUk9SIiAtPiBDb3ZhRGFuZ2VyCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGVsc2UgLT4gQ292YU5lb25DeWFuCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFRleHQoZGlzdC5lc3RhZG8sIGNvbG9yID0gY29sb3JFc3RhZG8sIGZvbnRXZWlnaHQgPSBGb250V2VpZ2h0LkJvbGQsIGZvbnRTaXplID0gMTIuc3ApCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBUZXh0KGRpc3QuZmVjaGFIb3JhLCBjb2xvciA9IENvdmFUZXh0U2Vjb25kYXJ5LCBmb250U2l6ZSA9IDEyLnNwKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgVGV4dChkaXN0Lm1lbnNhamUsIGNvbG9yID0gQ292YVRleHRQcmltYXJ5LCBmb250U2l6ZSA9IDEzLnNwKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGRpc3QuZXN0YWRvICE9ICJFTlZJQURPIikgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFJvdyhob3Jpem9udGFsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSg4LmRwKSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBPdXRsaW5lZEJ1dHRvbihvbkNsaWNrID0geyBvbkFjdHVhbGl6YXJFc3RhZG9EaXN0cmlidWNpb24oZGlzdC5pZCwgIkVOVklBRE8iKSB9KSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBJY29uKEljb25zLkRlZmF1bHQuQ2hlY2ssIGNvbnRlbnREZXNjcmlwdGlvbiA9IG51bGwsIG1vZGlmaWVyID0gTW9kaWZpZXIuc2l6ZSgxNi5kcCksIHRpbnQgPSBDb3ZhR3JlZW5QcmltYXJ5KQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgU3BhY2VyKE1vZGlmaWVyLndpZHRoKDQuZHApKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgVGV4dCgiQ29uZmlybWFyIGVudmlhZG8iLCBjb2xvciA9IENvdmFHcmVlblByaW1hcnkpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgT3V0bGluZWRCdXR0b24oCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBhYmllcnRvID0gYWJyaXJXaGF0c0FwcChjb250ZXh0LCBkaXN0Lm1lbnNhamUpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKCFhYmllcnRvKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9uTW9zdHJhck1lbnNhamUoIk5vIHNlIHB1ZG8gYWJyaXIgV2hhdHNBcHAgZW4gZXN0ZSBkaXNwb3NpdGl2by4iLCB0cnVlKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBJY29uKEljb25zLkF1dG9NaXJyb3JlZC5GaWxsZWQuU2VuZCwgY29udGVudERlc2NyaXB0aW9uID0gbnVsbCwgbW9kaWZpZXIgPSBNb2RpZmllci5zaXplKDE2LmRwKSwgdGludCA9IENvdmFOZW9uQ3lhbikKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFNwYWNlcihNb2RpZmllci53aWR0aCg0LmRwKSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFRleHQoIlJlYWJyaXIiLCBjb2xvciA9IENvdmFOZW9uQ3lhbikKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIFJvdyhob3Jpem9udGFsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSg4LmRwKSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIE91dGxpbmVkQnV0dG9uKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgY29waWFyQWxQb3J0YXBhcGVsZXMoY29udGV4dCwgIk1lbnNhamUgQ09WQSIsIGRpc3QubWVuc2FqZSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9uTW9zdHJhck1lbnNhamUoIk1lbnNhamUgY29waWFkbyBhbCBwb3J0YXBhcGVsZXMuIiwgZmFsc2UpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgSWNvbihJY29ucy5EZWZhdWx0LkNvbnRlbnRDb3B5LCBjb250ZW50RGVzY3JpcHRpb24gPSBudWxsLCBtb2RpZmllciA9IE1vZGlmaWVyLnNpemUoMTYuZHApKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBTcGFjZXIoTW9kaWZpZXIud2lkdGgoNC5kcCkpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFRleHQoIkNvcGlhciIpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIE91dGxpbmVkQnV0dG9uKG9uQ2xpY2sgPSB7IGRpc3RyaWJ1Y2lvbkFFbGltaW5hciA9IGRpc3QgfSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBJY29uKEljb25zLkRlZmF1bHQuRGVsZXRlLCBjb250ZW50RGVzY3JpcHRpb24gPSBudWxsLCB0aW50ID0gQ292YURhbmdlciwgbW9kaWZpZXIgPSBNb2RpZmllci5zaXplKDE2LmRwKSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgU3BhY2VyKE1vZGlmaWVyLndpZHRoKDQuZHApKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBUZXh0KCJFbGltaW5hciIsIGNvbG9yID0gQ292YURhbmdlcikKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0K
+package com.cova.esencial.ui.screens
+
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.Send
+import androidx.compose.material.icons.filled.Add
+import androidx.compose.material.icons.filled.Check
+import androidx.compose.material.icons.filled.ContentCopy
+import androidx.compose.material.icons.filled.Delete
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import com.cova.esencial.data.local.entities.DistribucionEntity
+import com.cova.esencial.data.templates.TipoReporte
+import com.cova.esencial.ui.components.ConfirmacionBorradoDialog
+import com.cova.esencial.ui.components.CovaSubScreenTopBar
+import com.cova.esencial.ui.components.abrirWhatsApp
+import com.cova.esencial.ui.components.copiarAlPortapapeles
+import com.cova.esencial.ui.theme.*
+import com.cova.esencial.viewmodel.CovaUiState
+
+/**
+ * COVA 2.0 — Módulo DISTRIBUCIÓN.
+ * Directorio de destinatarios con niveles (rutinarios / delicados) e
+ * historial de mensajes preparados. Un mensaje solo pasa a ENVIADO cuando
+ * el usuario lo confirma aquí; abrir WhatsApp no cuenta como envío.
+ */
+@Composable
+fun DistribucionScreen(
+    uiState: CovaUiState,
+    onGuardarDestinatario: (String, Boolean, Boolean) -> Unit,
+    onEliminarDestinatario: (Long) -> Unit,
+    onActualizarEstadoDistribucion: (Long, String) -> Unit,
+    onEliminarDistribucion: (Long) -> Unit,
+    onMostrarMensaje: (String, Boolean) -> Unit,
+    onBack: () -> Unit
+) {
+    val context = LocalContext.current
+
+    var nuevoNombre by remember { mutableStateOf("") }
+    var nuevoRutinarios by remember { mutableStateOf(true) }
+    var nuevoDelicados by remember { mutableStateOf(false) }
+    var distribucionAEliminar by remember { mutableStateOf<DistribucionEntity?>(null) }
+
+    if (distribucionAEliminar != null) {
+        ConfirmacionBorradoDialog(
+            titulo = "Eliminar registro",
+            mensaje = "¿Deseas eliminar este registro del historial de distribución?",
+            onConfirmar = {
+                onEliminarDistribucion(distribucionAEliminar!!.id)
+                distribucionAEliminar = null
+            },
+            onCancelar = { distribucionAEliminar = null }
+        )
+    }
+
+    Scaffold(
+        containerColor = CovaBgDark,
+        topBar = {
+            CovaSubScreenTopBar(
+                titulo = "DISTRIBUCIÓN",
+                subtitulo = "WhatsApp · Niveles 1 y 2 con autorización",
+                onBack = onBack
+            )
+        }
+    ) { padding ->
+        Column(
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(padding)
+                .verticalScroll(rememberScrollState())
+                .padding(16.dp),
+            verticalArrangement = Arrangement.spacedBy(14.dp)
+        ) {
+            Text("DESTINATARIOS HABITUALES", fontSize = 12.sp, fontWeight = FontWeight.Bold, color = CovaTextSecondary)
+
+            if (uiState.destinatarios.isEmpty()) {
+                Text(
+                    "Aún no hay destinatarios. Agrega el primero abajo (ej. Supervisor, Grupo operativo, Administración).",
+                    color = CovaTextSecondary, fontSize = 13.sp
+                )
+            } else {
+                uiState.destinatarios.forEach { dest ->
+                    Card(
+                        colors = CardDefaults.cardColors(containerColor = CovaSurfaceDark),
+                        border = BorderStroke(1.dp, CovaBorder),
+                        shape = RoundedCornerShape(12.dp)
+                    ) {
+                        Row(
+                            modifier = Modifier.fillMaxWidth().padding(12.dp),
+                            horizontalArrangement = Arrangement.SpaceBetween,
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            Column(modifier = Modifier.weight(1f)) {
+                                Text(dest.nombre, color = CovaTextPrimary, fontWeight = FontWeight.Bold, fontSize = 14.sp)
+                                val niveles = buildList {
+                                    if (dest.recibeRutinarios) add("Nivel 1 · Rutinarios")
+                                    if (dest.recibeDelicados) add("Nivel 2 · Delicados")
+                                }.joinToString(" · ")
+                                Text(niveles, color = CovaGreenPrimary, fontSize = 12.sp)
+                            }
+                            IconButton(onClick = { onEliminarDestinatario(dest.id) }) {
+                                Icon(Icons.Default.Delete, contentDescription = "Eliminar destinatario", tint = CovaDanger)
+                            }
+                        }
+                    }
+                }
+            }
+
+            OutlinedTextField(
+                value = nuevoNombre,
+                onValueChange = { nuevoNombre = it },
+                label = { Text("Nombre del destinatario o grupo") },
+                modifier = Modifier.fillMaxWidth(),
+                singleLine = true
+            )
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Checkbox(
+                    checked = nuevoRutinarios,
+                    onCheckedChange = { nuevoRutinarios = it },
+                    colors = CheckboxDefaults.colors(checkedColor = CovaGreenPrimary)
+                )
+                Text("Recibe rutinarios (Nivel 1)", color = CovaTextPrimary, fontSize = 13.sp)
+            }
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Checkbox(
+                    checked = nuevoDelicados,
+                    onCheckedChange = { nuevoDelicados = it },
+                    colors = CheckboxDefaults.colors(checkedColor = CovaNeonCyan)
+                )
+                Text("Recibe delicados (Nivel 2, con autorización)", color = CovaTextPrimary, fontSize = 13.sp)
+            }
+            Button(
+                onClick = {
+                    onGuardarDestinatario(nuevoNombre, nuevoRutinarios, nuevoDelicados)
+                    nuevoNombre = ""
+                    nuevoRutinarios = true
+                    nuevoDelicados = false
+                },
+                colors = ButtonDefaults.buttonColors(containerColor = CovaGreenPrimary),
+                modifier = Modifier.fillMaxWidth().height(48.dp)
+            ) {
+                Icon(Icons.Default.Add, contentDescription = null, tint = CovaBgDark)
+                Spacer(Modifier.width(6.dp))
+                Text("Agregar destinatario", color = CovaBgDark, fontWeight = FontWeight.Bold)
+            }
+
+            HorizontalDivider(color = CovaBorder)
+
+            Text(
+                text = "HISTORIAL DE DISTRIBUCIÓN (${uiState.distribuciones.size})",
+                fontSize = 13.sp, fontWeight = FontWeight.Bold, color = CovaTextSecondary
+            )
+            Text(
+                "Un mensaje preparado no es un mensaje enviado. Cuando confirmes el envío en WhatsApp, márcalo aquí como ENVIADO.",
+                color = CovaTextSecondary, fontSize = 12.sp
+            )
+
+            if (uiState.distribuciones.isEmpty()) {
+                Text("Todavía no hay mensajes distribuidos.", color = CovaTextSecondary, fontSize = 13.sp)
+            } else {
+                uiState.distribuciones.forEach { dist ->
+                    Card(
+                        colors = CardDefaults.cardColors(containerColor = CovaSurfaceDark),
+                        border = BorderStroke(1.dp, CovaBorder),
+                        shape = RoundedCornerShape(12.dp)
+                    ) {
+                        Column(modifier = Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                            Row(
+                                modifier = Modifier.fillMaxWidth(),
+                                horizontalArrangement = Arrangement.SpaceBetween,
+                                verticalAlignment = Alignment.CenterVertically
+                            ) {
+                                val tituloTipo = if (dist.tipoReporte == "RECORRIDO") {
+                                    "RECORRIDO"
+                                } else {
+                                    TipoReporte.fromCode(dist.tipoReporte).titulo
+                                }
+                                Text(
+                                    text = "$tituloTipo · ${dist.destinatarioNombre}",
+                                    color = CovaGreenPrimary, fontWeight = FontWeight.Bold, fontSize = 13.sp,
+                                    modifier = Modifier.weight(1f)
+                                )
+                                val colorEstado = when (dist.estado) {
+                                    "ENVIADO" -> CovaGreenPrimary
+                                    "ERROR" -> CovaDanger
+                                    else -> CovaNeonCyan
+                                }
+                                Text(dist.estado, color = colorEstado, fontWeight = FontWeight.Bold, fontSize = 12.sp)
+                            }
+                            Text(dist.fechaHora, color = CovaTextSecondary, fontSize = 12.sp)
+                            Text(dist.mensaje, color = CovaTextPrimary, fontSize = 13.sp)
+                            if (dist.estado != "ENVIADO") {
+                                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                                    OutlinedButton(onClick = { onActualizarEstadoDistribucion(dist.id, "ENVIADO") }) {
+                                        Icon(Icons.Default.Check, contentDescription = null, modifier = Modifier.size(16.dp), tint = CovaGreenPrimary)
+                                        Spacer(Modifier.width(4.dp))
+                                        Text("Confirmar enviado", color = CovaGreenPrimary)
+                                    }
+                                    OutlinedButton(
+                                        onClick = {
+                                            val abierto = abrirWhatsApp(context, dist.mensaje)
+                                            if (!abierto) {
+                                                onMostrarMensaje("No se pudo abrir WhatsApp en este dispositivo.", true)
+                                            }
+                                        }
+                                    ) {
+                                        Icon(Icons.AutoMirrored.Filled.Send, contentDescription = null, modifier = Modifier.size(16.dp), tint = CovaNeonCyan)
+                                        Spacer(Modifier.width(4.dp))
+                                        Text("Reabrir", color = CovaNeonCyan)
+                                    }
+                                }
+                            }
+                            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                                OutlinedButton(
+                                    onClick = {
+                                        copiarAlPortapapeles(context, "Mensaje COVA", dist.mensaje)
+                                        onMostrarMensaje("Mensaje copiado al portapapeles.", false)
+                                    }
+                                ) {
+                                    Icon(Icons.Default.ContentCopy, contentDescription = null, modifier = Modifier.size(16.dp))
+                                    Spacer(Modifier.width(4.dp))
+                                    Text("Copiar")
+                                }
+                                OutlinedButton(onClick = { distribucionAEliminar = dist }) {
+                                    Icon(Icons.Default.Delete, contentDescription = null, tint = CovaDanger, modifier = Modifier.size(16.dp))
+                                    Spacer(Modifier.width(4.dp))
+                                    Text("Eliminar", color = CovaDanger)
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
