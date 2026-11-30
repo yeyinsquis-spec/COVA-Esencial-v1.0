@@ -1,1 +1,84 @@
-cGx1Z2lucyB7CiAgICBpZCgiY29tLmFuZHJvaWQuYXBwbGljYXRpb24iKQogICAgaWQoIm9yZy5qZXRicmFpbnMua290bGluLmFuZHJvaWQiKQogICAgaWQoIm9yZy5qZXRicmFpbnMua290bGluLnBsdWdpbi5jb21wb3NlIikKICAgIGlkKCJjb20uZ29vZ2xlLmRldnRvb2xzLmtzcCIpCn0KCmFuZHJvaWQgewogICAgbmFtZXNwYWNlID0gImNvbS5jb3ZhLmVzZW5jaWFsIgogICAgY29tcGlsZVNkayA9IDM0CgogICAgZGVmYXVsdENvbmZpZyB7CiAgICAgICAgYXBwbGljYXRpb25JZCA9ICJjb20uY292YS5lc2VuY2lhbCIKICAgICAgICBtaW5TZGsgPSAyNgogICAgICAgIHRhcmdldFNkayA9IDM0CiAgICAgICAgdmVyc2lvbkNvZGUgPSAyCiAgICAgICAgdmVyc2lvbk5hbWUgPSAiMi4wLjAiCgogICAgICAgIHRlc3RJbnN0cnVtZW50YXRpb25SdW5uZXIgPSAiYW5kcm9pZHgudGVzdC5ydW5uZXIuQW5kcm9pZEpVbml0UnVubmVyIgogICAgICAgIHZlY3RvckRyYXdhYmxlcyB7CiAgICAgICAgICAgIHVzZVN1cHBvcnRMaWJyYXJ5ID0gdHJ1ZQogICAgICAgIH0KICAgIH0KCiAgICBidWlsZFR5cGVzIHsKICAgICAgICByZWxlYXNlIHsKICAgICAgICAgICAgaXNNaW5pZnlFbmFibGVkID0gZmFsc2UKICAgICAgICAgICAgcHJvZ3VhcmRGaWxlcygKICAgICAgICAgICAgICAgIGdldERlZmF1bHRQcm9ndWFyZEZpbGUoInByb2d1YXJkLWFuZHJvaWQtb3B0aW1pemUudHh0IiksCiAgICAgICAgICAgICAgICAicHJvZ3VhcmQtcnVsZXMucHJvIgogICAgICAgICAgICApCiAgICAgICAgfQogICAgfQoKICAgIGNvbXBpbGVPcHRpb25zIHsKICAgICAgICBzb3VyY2VDb21wYXRpYmlsaXR5ID0gSmF2YVZlcnNpb24uVkVSU0lPTl8xNwogICAgICAgIHRhcmdldENvbXBhdGliaWxpdHkgPSBKYXZhVmVyc2lvbi5WRVJTSU9OXzE3CiAgICB9CgogICAga290bGluT3B0aW9ucyB7CiAgICAgICAganZtVGFyZ2V0ID0gIjE3IgogICAgfQoKICAgIGJ1aWxkRmVhdHVyZXMgewogICAgICAgIGNvbXBvc2UgPSB0cnVlCiAgICB9CgogICAga3NwIHsKICAgICAgICBhcmcoInJvb20uc2NoZW1hTG9jYXRpb24iLCAiJHByb2plY3REaXIvc2NoZW1hcyIpCiAgICB9CgogICAgcGFja2FnaW5nIHsKICAgICAgICByZXNvdXJjZXMgewogICAgICAgICAgICBleGNsdWRlcyArPSAiL01FVEEtSU5GL3tBTDIuMCxMR1BMMi4xfSIKICAgICAgICB9CiAgICB9Cn0KCmRlcGVuZGVuY2llcyB7CiAgICB2YWwgY29tcG9zZUJvbSA9IHBsYXRmb3JtKCJhbmRyb2lkeC5jb21wb3NlOmNvbXBvc2UtYm9tOjIwMjQuMDYuMDAiKQogICAgaW1wbGVtZW50YXRpb24oY29tcG9zZUJvbSkKICAgIGFuZHJvaWRUZXN0SW1wbGVtZW50YXRpb24oY29tcG9zZUJvbSkKCiAgICBpbXBsZW1lbnRhdGlvbigiYW5kcm9pZHguY29yZTpjb3JlLWt0eDoxLjEzLjEiKQogICAgaW1wbGVtZW50YXRpb24oImFuZHJvaWR4LmxpZmVjeWNsZTpsaWZlY3ljbGUtcnVudGltZS1rdHg6Mi44LjMiKQogICAgaW1wbGVtZW50YXRpb24oImFuZHJvaWR4LmxpZmVjeWNsZTpsaWZlY3ljbGUtdmlld21vZGVsLWNvbXBvc2U6Mi44LjMiKQogICAgaW1wbGVtZW50YXRpb24oImFuZHJvaWR4LmFjdGl2aXR5OmFjdGl2aXR5LWNvbXBvc2U6MS45LjAiKQogICAgaW1wbGVtZW50YXRpb24oImFuZHJvaWR4LmNvbXBvc2UudWk6dWkiKQogICAgaW1wbGVtZW50YXRpb24oImFuZHJvaWR4LmNvbXBvc2UudWk6dWktZ3JhcGhpY3MiKQogICAgaW1wbGVtZW50YXRpb24oImFuZHJvaWR4LmNvbXBvc2UudWk6dWktdG9vbGluZy1wcmV2aWV3IikKICAgIGltcGxlbWVudGF0aW9uKCJhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMzptYXRlcmlhbDMiKQogICAgaW1wbGVtZW50YXRpb24oImFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWw6bWF0ZXJpYWwtaWNvbnMtZXh0ZW5kZWQiKQogICAgaW1wbGVtZW50YXRpb24oImFuZHJvaWR4Lm5hdmlnYXRpb246bmF2aWdhdGlvbi1jb21wb3NlOjIuNy43IikKCiAgICAvLyBSb29tIChTUUxpdGUgbG9jYWwgb2ZmbGluZSkKICAgIHZhbCByb29tVmVyc2lvbiA9ICIyLjYuMSIKICAgIGltcGxlbWVudGF0aW9uKCJhbmRyb2lkeC5yb29tOnJvb20tcnVudGltZTokcm9vbVZlcnNpb24iKQogICAgaW1wbGVtZW50YXRpb24oImFuZHJvaWR4LnJvb206cm9vbS1rdHg6JHJvb21WZXJzaW9uIikKICAgIGtzcCgiYW5kcm9pZHgucm9vbTpyb29tLWNvbXBpbGVyOiRyb29tVmVyc2lvbiIpCgogICAgLy8gUHJ1ZWJhcyB1bml0YXJpYXMKICAgIHRlc3RJbXBsZW1lbnRhdGlvbigianVuaXQ6anVuaXQ6NC4xMy4yIikKICAgIHRlc3RJbXBsZW1lbnRhdGlvbigib3JnLmpzb246anNvbjoyMDI0MDMwMyIpCn0K
+plugins {
+    id("com.android.application")
+    id("org.jetbrains.kotlin.android")
+    id("org.jetbrains.kotlin.plugin.compose")
+    id("com.google.devtools.ksp")
+}
+
+android {
+    namespace = "com.cova.esencial"
+    compileSdk = 34
+
+    defaultConfig {
+        applicationId = "com.cova.esencial"
+        minSdk = 26
+        targetSdk = 34
+        versionCode = 2
+        versionName = "2.0.0"
+
+        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+        vectorDrawables {
+            useSupportLibrary = true
+        }
+    }
+
+    buildTypes {
+        release {
+            isMinifyEnabled = false
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro"
+            )
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+
+    kotlinOptions {
+        jvmTarget = "17"
+    }
+
+    buildFeatures {
+        compose = true
+    }
+
+    ksp {
+        arg("room.schemaLocation", "$projectDir/schemas")
+    }
+
+    packaging {
+        resources {
+            excludes += "/META-INF/{AL2.0,LGPL2.1}"
+        }
+    }
+}
+
+dependencies {
+    val composeBom = platform("androidx.compose:compose-bom:2024.06.00")
+    implementation(composeBom)
+    androidTestImplementation(composeBom)
+
+    implementation("androidx.core:core-ktx:1.13.1")
+    implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.8.3")
+    implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.8.3")
+    implementation("androidx.activity:activity-compose:1.9.0")
+    implementation("androidx.compose.ui:ui")
+    implementation("androidx.compose.ui:ui-graphics")
+    implementation("androidx.compose.ui:ui-tooling-preview")
+    implementation("androidx.compose.material3:material3")
+    implementation("androidx.compose.material:material-icons-extended")
+    implementation("androidx.navigation:navigation-compose:2.7.7")
+
+    // Room (SQLite local offline)
+    val roomVersion = "2.6.1"
+    implementation("androidx.room:room-runtime:$roomVersion")
+    implementation("androidx.room:room-ktx:$roomVersion")
+    ksp("androidx.room:room-compiler:$roomVersion")
+
+    // Pruebas unitarias
+    testImplementation("junit:junit:4.13.2")
+    testImplementation("org.json:json:20240303")
+}
