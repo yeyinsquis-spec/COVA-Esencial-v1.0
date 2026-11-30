@@ -1,1 +1,76 @@
-cGFja2FnZSBjb20uY292YS5lc2VuY2lhbC5kYXRhLmxvY2FsCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWR4LnJvb20uRGF0YWJhc2UKaW1wb3J0IGFuZHJvaWR4LnJvb20uUm9vbQppbXBvcnQgYW5kcm9pZHgucm9vbS5Sb29tRGF0YWJhc2UKaW1wb3J0IGFuZHJvaWR4LnJvb20ubWlncmF0aW9uLk1pZ3JhdGlvbgppbXBvcnQgYW5kcm9pZHguc3FsaXRlLmRiLlN1cHBvcnRTUUxpdGVEYXRhYmFzZQppbXBvcnQgY29tLmNvdmEuZXNlbmNpYWwuZGF0YS5sb2NhbC5kYW8uKgppbXBvcnQgY29tLmNvdmEuZXNlbmNpYWwuZGF0YS5sb2NhbC5lbnRpdGllcy4qCgpARGF0YWJhc2UoCiAgICBlbnRpdGllcyA9IFsKICAgICAgICBDYXNldGFFbnRpdHk6OmNsYXNzLAogICAgICAgIENvbnNpZ25hRW50aXR5OjpjbGFzcywKICAgICAgICBQbGFudGlsbGFSZWNvcnJpZG9FbnRpdHk6OmNsYXNzLAogICAgICAgIFJlY29ycmlkb0VudGl0eTo6Y2xhc3MsCiAgICAgICAgUmVwb3J0ZUVudGl0eTo6Y2xhc3MsCiAgICAgICAgQ29uZmlndXJhY2lvbkVudGl0eTo6Y2xhc3MsCiAgICAgICAgRGVzdGluYXRhcmlvRW50aXR5OjpjbGFzcywKICAgICAgICBEaXN0cmlidWNpb25FbnRpdHk6OmNsYXNzCiAgICBdLAogICAgdmVyc2lvbiA9IDIsCiAgICBleHBvcnRTY2hlbWEgPSB0cnVlCikKYWJzdHJhY3QgY2xhc3MgQ292YURhdGFiYXNlIDogUm9vbURhdGFiYXNlKCkgewogICAgYWJzdHJhY3QgZnVuIGNhc2V0YURhbygpOiBDYXNldGFEYW8KICAgIGFic3RyYWN0IGZ1biBjb25zaWduYURhbygpOiBDb25zaWduYURhbwogICAgYWJzdHJhY3QgZnVuIHBsYW50aWxsYVJlY29ycmlkb0RhbygpOiBQbGFudGlsbGFSZWNvcnJpZG9EYW8KICAgIGFic3RyYWN0IGZ1biByZWNvcnJpZG9EYW8oKTogUmVjb3JyaWRvRGFvCiAgICBhYnN0cmFjdCBmdW4gcmVwb3J0ZURhbygpOiBSZXBvcnRlRGFvCiAgICBhYnN0cmFjdCBmdW4gY29uZmlndXJhY2lvbkRhbygpOiBDb25maWd1cmFjaW9uRGFvCiAgICBhYnN0cmFjdCBmdW4gZGVzdGluYXRhcmlvRGFvKCk6IERlc3RpbmF0YXJpb0RhbwogICAgYWJzdHJhY3QgZnVuIGRpc3RyaWJ1Y2lvbkRhbygpOiBEaXN0cmlidWNpb25EYW8KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgREFUQUJBU0VfTkFNRSA9ICJjb3ZhX2VzZW5jaWFsLmRiIgoKICAgICAgICBAVm9sYXRpbGUKICAgICAgICBwcml2YXRlIHZhciBJTlNUQU5DRTogQ292YURhdGFiYXNlPyA9IG51bGwKCiAgICAgICAgLyoqCiAgICAgICAgICogTWlncmFjacOzbiB2MSAtPiB2MiAoQ09WQSAyLjApIHNpbiBww6lyZGlkYSBkZSBkYXRvczoKICAgICAgICAgKiBhZ3JlZ2EgdGV4dG8gb3JpZ2luYWwgeSB1YmljYWNpw7NuIGEgcmVwb3J0ZXMsIGVzdGFkbyBhIHJlY29ycmlkb3MKICAgICAgICAgKiB5IGNyZWEgbGFzIHRhYmxhcyBkZSBkaXN0cmlidWNpw7NuLiBOdW5jYSBzZSB1c2EKICAgICAgICAgKiBmYWxsYmFja1RvRGVzdHJ1Y3RpdmVNaWdyYXRpb24oKSBwYXJhIHByb3RlZ2VyIGVsIGhpc3RvcmlhbC4KICAgICAgICAgKi8KICAgICAgICB2YWwgTUlHUkFUSU9OXzFfMiA9IG9iamVjdCA6IE1pZ3JhdGlvbigxLCAyKSB7CiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBtaWdyYXRlKGRiOiBTdXBwb3J0U1FMaXRlRGF0YWJhc2UpIHsKICAgICAgICAgICAgICAgIGRiLmV4ZWNTUUwoIkFMVEVSIFRBQkxFIHJlcG9ydGVzIEFERCBDT0xVTU4gdGV4dG9PcmlnaW5hbCBURVhUIE5PVCBOVUxMIERFRkFVTFQgJyciKQogICAgICAgICAgICAgICAgZGIuZXhlY1NRTCgiQUxURVIgVEFCTEUgcmVwb3J0ZXMgQUREIENPTFVNTiB1YmljYWNpb24gVEVYVCBOT1QgTlVMTCBERUZBVUxUICcnIikKICAgICAgICAgICAgICAgIGRiLmV4ZWNTUUwoIkFMVEVSIFRBQkxFIHJlY29ycmlkb3NfcmVhbGl6YWRvcyBBREQgQ09MVU1OIGVzdGFkbyBURVhUIE5PVCBOVUxMIERFRkFVTFQgJ1JFQUxJWkFETyciKQogICAgICAgICAgICAgICAgZGIuZXhlY1NRTCgKICAgICAgICAgICAgICAgICAgICAiQ1JFQVRFIFRBQkxFIElGIE5PVCBFWElTVFMgYGRlc3RpbmF0YXJpb3NgIChgaWRgIElOVEVHRVIgUFJJTUFSWSBLRVkgQVVUT0lOQ1JFTUVOVCBOT1QgTlVMTCwgYG5vbWJyZWAgVEVYVCBOT1QgTlVMTCwgYHJlY2liZVJ1dGluYXJpb3NgIElOVEVHRVIgTk9UIE5VTEwsIGByZWNpYmVEZWxpY2Fkb3NgIElOVEVHRVIgTk9UIE5VTEwsIGBhY3Rpdm9gIElOVEVHRVIgTk9UIE5VTEwpIgogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgZGIuZXhlY1NRTCgKICAgICAgICAgICAgICAgICAgICAiQ1JFQVRFIFRBQkxFIElGIE5PVCBFWElTVFMgYGRpc3RyaWJ1Y2lvbmVzYCAoYGlkYCBJTlRFR0VSIFBSSU1BUlkgS0VZIEFVVE9JTkNSRU1FTlQgTk9UIE5VTEwsIGB0aXBvUmVwb3J0ZWAgVEVYVCBOT1QgTlVMTCwgYGRlc3RpbmF0YXJpb05vbWJyZWAgVEVYVCBOT1QgTlVMTCwgYG1lbnNhamVgIFRFWFQgTk9UIE5VTEwsIGBlc3RhZG9gIFRFWFQgTk9UIE5VTEwsIGBmZWNoYUhvcmFgIFRFWFQgTk9UIE5VTEwsIGB0aW1lc3RhbXBgIElOVEVHRVIgTk9UIE5VTEwpIgogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBmdW4gZ2V0SW5zdGFuY2UoY29udGV4dDogQ29udGV4dCk6IENvdmFEYXRhYmFzZSB7CiAgICAgICAgICAgIHJldHVybiBJTlNUQU5DRSA/OiBzeW5jaHJvbml6ZWQodGhpcykgewogICAgICAgICAgICAgICAgdmFsIGluc3RhbmNlID0gUm9vbS5kYXRhYmFzZUJ1aWxkZXIoCiAgICAgICAgICAgICAgICAgICAgY29udGV4dC5hcHBsaWNhdGlvbkNvbnRleHQsCiAgICAgICAgICAgICAgICAgICAgQ292YURhdGFiYXNlOjpjbGFzcy5qYXZhLAogICAgICAgICAgICAgICAgICAgIERBVEFCQVNFX05BTUUKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICAuYWRkTWlncmF0aW9ucyhNSUdSQVRJT05fMV8yKQogICAgICAgICAgICAgICAgICAgIC5idWlsZCgpCiAgICAgICAgICAgICAgICBJTlNUQU5DRSA9IGluc3RhbmNlCiAgICAgICAgICAgICAgICBpbnN0YW5jZQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9Cg==
+package com.cova.esencial.data.local
+
+import android.content.Context
+import androidx.room.Database
+import androidx.room.Room
+import androidx.room.RoomDatabase
+import androidx.room.migration.Migration
+import androidx.sqlite.db.SupportSQLiteDatabase
+import com.cova.esencial.data.local.dao.*
+import com.cova.esencial.data.local.entities.*
+
+@Database(
+    entities = [
+        CasetaEntity::class,
+        ConsignaEntity::class,
+        PlantillaRecorridoEntity::class,
+        RecorridoEntity::class,
+        ReporteEntity::class,
+        ConfiguracionEntity::class,
+        DestinatarioEntity::class,
+        DistribucionEntity::class
+    ],
+    version = 2,
+    exportSchema = true
+)
+abstract class CovaDatabase : RoomDatabase() {
+    abstract fun casetaDao(): CasetaDao
+    abstract fun consignaDao(): ConsignaDao
+    abstract fun plantillaRecorridoDao(): PlantillaRecorridoDao
+    abstract fun recorridoDao(): RecorridoDao
+    abstract fun reporteDao(): ReporteDao
+    abstract fun configuracionDao(): ConfiguracionDao
+    abstract fun destinatarioDao(): DestinatarioDao
+    abstract fun distribucionDao(): DistribucionDao
+
+    companion object {
+        const val DATABASE_NAME = "cova_esencial.db"
+
+        @Volatile
+        private var INSTANCE: CovaDatabase? = null
+
+        /**
+         * Migración v1 -> v2 (COVA 2.0) sin pérdida de datos:
+         * agrega texto original y ubicación a reportes, estado a recorridos
+         * y crea las tablas de distribución. Nunca se usa
+         * fallbackToDestructiveMigration() para proteger el historial.
+         */
+        val MIGRATION_1_2 = object : Migration(1, 2) {
+            override fun migrate(db: SupportSQLiteDatabase) {
+                db.execSQL("ALTER TABLE reportes ADD COLUMN textoOriginal TEXT NOT NULL DEFAULT ''")
+                db.execSQL("ALTER TABLE reportes ADD COLUMN ubicacion TEXT NOT NULL DEFAULT ''")
+                db.execSQL("ALTER TABLE recorridos_realizados ADD COLUMN estado TEXT NOT NULL DEFAULT 'REALIZADO'")
+                db.execSQL(
+                    "CREATE TABLE IF NOT EXISTS `destinatarios` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `nombre` TEXT NOT NULL, `recibeRutinarios` INTEGER NOT NULL, `recibeDelicados` INTEGER NOT NULL, `activo` INTEGER NOT NULL)"
+                )
+                db.execSQL(
+                    "CREATE TABLE IF NOT EXISTS `distribuciones` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `tipoReporte` TEXT NOT NULL, `destinatarioNombre` TEXT NOT NULL, `mensaje` TEXT NOT NULL, `estado` TEXT NOT NULL, `fechaHora` TEXT NOT NULL, `timestamp` INTEGER NOT NULL)"
+                )
+            }
+        }
+
+        fun getInstance(context: Context): CovaDatabase {
+            return INSTANCE ?: synchronized(this) {
+                val instance = Room.databaseBuilder(
+                    context.applicationContext,
+                    CovaDatabase::class.java,
+                    DATABASE_NAME
+                )
+                    .addMigrations(MIGRATION_1_2)
+                    .build()
+                INSTANCE = instance
+                instance
+            }
+        }
+    }
+}
