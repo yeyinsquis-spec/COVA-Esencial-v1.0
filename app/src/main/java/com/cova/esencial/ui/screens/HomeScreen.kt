@@ -1,1 +1,260 @@
-cGFja2FnZSBjb20uY292YS5lc2VuY2lhbC51aS5zY3JlZW5zCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLkJvcmRlclN0cm9rZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmNsaWNrYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC4qCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ucmVtZW1iZXJTY3JvbGxTdGF0ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnNoYXBlLlJvdW5kZWRDb3JuZXJTaGFwZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnZlcnRpY2FsU2Nyb2xsCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsLmljb25zLkljb25zCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsLmljb25zLmZpbGxlZC4qCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy4qCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5BbGlnbm1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MudmVjdG9yLkltYWdlVmVjdG9yCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuZm9udC5Gb250V2VpZ2h0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5zcAppbXBvcnQgY29tLmNvdmEuZXNlbmNpYWwuZGF0YS5sb2NhbC5lbnRpdGllcy5DYXNldGFFbnRpdHkKaW1wb3J0IGNvbS5jb3ZhLmVzZW5jaWFsLnVpLmNvbXBvbmVudHMuT2ZmbGluZVN0YXR1c0JhZGdlCmltcG9ydCBjb20uY292YS5lc2VuY2lhbC51aS50aGVtZS4qCmltcG9ydCBjb20uY292YS5lc2VuY2lhbC52aWV3bW9kZWwuQ292YVVpU3RhdGUKCkBDb21wb3NhYmxlCmZ1biBIb21lU2NyZWVuKAogICAgdWlTdGF0ZTogQ292YVVpU3RhdGUsCiAgICBvblNlbGVjdENhc2V0YTogKFN0cmluZykgLT4gVW5pdCwKICAgIG9uTmF2aWdhdGU6IChTdHJpbmcpIC0+IFVuaXQKKSB7CiAgICBTY2FmZm9sZCgKICAgICAgICBjb250YWluZXJDb2xvciA9IENvdmFCZ0RhcmsKICAgICkgeyBwYWRkaW5nIC0+CiAgICAgICAgQ29sdW1uKAogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgICAgICAuZmlsbE1heFNpemUoKQogICAgICAgICAgICAgICAgLnBhZGRpbmcocGFkZGluZykKICAgICAgICAgICAgICAgIC52ZXJ0aWNhbFNjcm9sbChyZW1lbWJlclNjcm9sbFN0YXRlKCkpCiAgICAgICAgICAgICAgICAucGFkZGluZygxNi5kcCksCiAgICAgICAgICAgIHZlcnRpY2FsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSgxNi5kcCkKICAgICAgICApIHsKICAgICAgICAgICAgLy8gQ2FiZWNlcmEgQ09WQSArIENvbmZpZ3VyYWNpw7NuICsgRXN0YWRvIE9mZmxpbmUKICAgICAgICAgICAgUm93KAogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKSwKICAgICAgICAgICAgICAgIGhvcml6b250YWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LlNwYWNlQmV0d2VlbiwKICAgICAgICAgICAgICAgIHZlcnRpY2FsQWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlclZlcnRpY2FsbHkKICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICBDb2x1bW4gewogICAgICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgICAgIHRleHQgPSAiQ09WQSIsCiAgICAgICAgICAgICAgICAgICAgICAgIGZvbnRTaXplID0gMzAuc3AsCiAgICAgICAgICAgICAgICAgICAgICAgIGZvbnRXZWlnaHQgPSBGb250V2VpZ2h0LkV4dHJhQm9sZCwKICAgICAgICAgICAgICAgICAgICAgICAgbGV0dGVyU3BhY2luZyA9IDIuc3AsCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbG9yID0gQ292YVRleHRQcmltYXJ5CiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgICAgIHRleHQgPSAiQXNpc3RlbmNpYSBPcGVyYXRpdmEgwrcgdjIuMCIsCiAgICAgICAgICAgICAgICAgICAgICAgIGZvbnRTaXplID0gMTMuc3AsCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbG9yID0gQ292YU5lb25DeWFuCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgSWNvbkJ1dHRvbigKICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0geyBvbk5hdmlnYXRlKCJjb25maWd1cmFjaW9uIikgfSwKICAgICAgICAgICAgICAgICAgICBjb2xvcnMgPSBJY29uQnV0dG9uRGVmYXVsdHMuaWNvbkJ1dHRvbkNvbG9ycygKICAgICAgICAgICAgICAgICAgICAgICAgY29udGFpbmVyQ29sb3IgPSBDb3ZhU3VyZmFjZURhcmsKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgICAgICBJY29uKAogICAgICAgICAgICAgICAgICAgICAgICBpbWFnZVZlY3RvciA9IEljb25zLkRlZmF1bHQuU2V0dGluZ3MsCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRlbnREZXNjcmlwdGlvbiA9ICJDb25maWd1cmFjacOzbiIsCiAgICAgICAgICAgICAgICAgICAgICAgIHRpbnQgPSBDb3ZhVGV4dFByaW1hcnkKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIE9mZmxpbmVTdGF0dXNCYWRnZSgpCgogICAgICAgICAgICAvLyBTZWxlY3RvciBkZSBDYXNldGEKICAgICAgICAgICAgQ2FyZCgKICAgICAgICAgICAgICAgIGNvbG9ycyA9IENhcmREZWZhdWx0cy5jYXJkQ29sb3JzKGNvbnRhaW5lckNvbG9yID0gQ292YVN1cmZhY2VEYXJrKSwKICAgICAgICAgICAgICAgIGJvcmRlciA9IEJvcmRlclN0cm9rZSgxLmRwLCBDb3ZhQm9yZGVyKSwKICAgICAgICAgICAgICAgIHNoYXBlID0gUm91bmRlZENvcm5lclNoYXBlKDE0LmRwKQogICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgIENvbHVtbigKICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgICAgICAgICAgICAgIC5maWxsTWF4V2lkdGgoKQogICAgICAgICAgICAgICAgICAgICAgICAucGFkZGluZygxNC5kcCksCiAgICAgICAgICAgICAgICAgICAgdmVydGljYWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDEwLmRwKQogICAgICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICAgICAgUm93KAogICAgICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLAogICAgICAgICAgICAgICAgICAgICAgICBob3Jpem9udGFsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5TcGFjZUJldHdlZW4sCiAgICAgICAgICAgICAgICAgICAgICAgIHZlcnRpY2FsQWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlclZlcnRpY2FsbHkKICAgICAgICAgICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRleHQgPSAiQ0FTRVRBIE9QRVJBVElWQSIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBmb250U2l6ZSA9IDEyLnNwLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgZm9udFdlaWdodCA9IEZvbnRXZWlnaHQuQm9sZCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbG9yID0gQ292YVRleHRTZWNvbmRhcnkKICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICAgICB2YWwgYWN0aXZhID0gdWlTdGF0ZS5jYXNldGFBY3RpdmEKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGFjdGl2YSAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRleHQgPSAiTcOzZHVsb3M6ICR7YWN0aXZhLm1vZHVsb3N9IiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBmb250U2l6ZSA9IDEzLnNwLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZvbnRXZWlnaHQgPSBGb250V2VpZ2h0LkJvbGQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBDb3ZhR3JlZW5QcmltYXJ5CiAgICAgICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgICAgIFJvdygKICAgICAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKSwKICAgICAgICAgICAgICAgICAgICAgICAgaG9yaXpvbnRhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoOC5kcCkKICAgICAgICAgICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgICAgICAgICAgdWlTdGF0ZS5jYXNldGFzLmZvckVhY2ggeyBjYXNldGE6IENhc2V0YUVudGl0eSAtPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsIHNlbGVjdGVkID0gY2FzZXRhLmNvZGlnbyA9PSB1aVN0YXRlLmNhc2V0YUFjdGl2YT8uY29kaWdvCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBGaWx0ZXJDaGlwKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNlbGVjdGVkID0gc2VsZWN0ZWQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHsgb25TZWxlY3RDYXNldGEoY2FzZXRhLmNvZGlnbykgfSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBsYWJlbCA9IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRleHQgPSBjYXNldGEubm9tYnJlLnJlbW92ZVByZWZpeCgiQ2FzZXRhICIpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZm9udFdlaWdodCA9IGlmIChzZWxlY3RlZCkgRm9udFdlaWdodC5Cb2xkIGVsc2UgRm9udFdlaWdodC5NZWRpdW0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgY29sb3JzID0gRmlsdGVyQ2hpcERlZmF1bHRzLmZpbHRlckNoaXBDb2xvcnMoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNlbGVjdGVkQ29udGFpbmVyQ29sb3IgPSBDb3ZhR3JlZW5QcmltYXJ5LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzZWxlY3RlZExhYmVsQ29sb3IgPSBDb3ZhQmdEYXJrLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBjb250YWluZXJDb2xvciA9IENvdmFTdXJmYWNlRWxldmF0ZWQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGxhYmVsQ29sb3IgPSBDb3ZhVGV4dFByaW1hcnkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIud2VpZ2h0KDFmKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CgogICAgICAgICAgICAvLyBDdWFkcsOtY3VsYSBkZSAyIGNvbHVtbmFzIGNvbiBsb3MgNCBhY2Nlc29zIHByaW5jaXBhbGVzCiAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICB0ZXh0ID0gIk3Dk0RVTE9TIFBSSU5DSVBBTEVTIiwKICAgICAgICAgICAgICAgIGZvbnRTaXplID0gMTIuc3AsCiAgICAgICAgICAgICAgICBmb250V2VpZ2h0ID0gRm9udFdlaWdodC5Cb2xkLAogICAgICAgICAgICAgICAgY29sb3IgPSBDb3ZhVGV4dFNlY29uZGFyeQogICAgICAgICAgICApCgogICAgICAgICAgICBSb3coCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLAogICAgICAgICAgICAgICAgaG9yaXpvbnRhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoMTIuZHApCiAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgTWVudUdyaWRDYXJkKAogICAgICAgICAgICAgICAgICAgIHRpdHVsbyA9ICJSRVBPUlRFUyIsCiAgICAgICAgICAgICAgICAgICAgZGVzY3JpcGNpb24gPSAiSW5pY2lvLCBjaWVycmUsIG5vdmVkYWRlcyBlIGluY2lkZW50ZXMiLAogICAgICAgICAgICAgICAgICAgIGljb25vID0gSWNvbnMuRGVmYXVsdC5EZXNjcmlwdGlvbiwKICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0geyBvbk5hdmlnYXRlKCJyZXBvcnRlcyIpIH0sCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci53ZWlnaHQoMWYpCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICBNZW51R3JpZENhcmQoCiAgICAgICAgICAgICAgICAgICAgdGl0dWxvID0gIlJFQ09SUklET1MiLAogICAgICAgICAgICAgICAgICAgIGRlc2NyaXBjaW9uID0gIlBsYW50aWxsYXMgcG9yIGNhc2V0YSBlIGhpc3RvcmlhbCIsCiAgICAgICAgICAgICAgICAgICAgaWNvbm8gPSBJY29ucy5EZWZhdWx0LkRpcmVjdGlvbnNXYWxrLAogICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7IG9uTmF2aWdhdGUoInJlY29ycmlkb3MiKSB9LAogICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIud2VpZ2h0KDFmKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CgogICAgICAgICAgICBSb3coCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLAogICAgICAgICAgICAgICAgaG9yaXpvbnRhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoMTIuZHApCiAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgTWVudUdyaWRDYXJkKAogICAgICAgICAgICAgICAgICAgIHRpdHVsbyA9ICJNQU5VQUwiLAogICAgICAgICAgICAgICAgICAgIGRlc2NyaXBjaW9uID0gIkNvbnNpZ25hcywgcHJvdG9jb2xvcyB5IGLDunNxdWVkYSIsCiAgICAgICAgICAgICAgICAgICAgaWNvbm8gPSBJY29ucy5EZWZhdWx0Lk1lbnVCb29rLAogICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7IG9uTmF2aWdhdGUoIm1hbnVhbCIpIH0sCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci53ZWlnaHQoMWYpCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICBNZW51R3JpZENhcmQoCiAgICAgICAgICAgICAgICAgICAgdGl0dWxvID0gIkFTSVNURU5URVNcbkRFIFRVUk5PIiwKICAgICAgICAgICAgICAgICAgICBkZXNjcmlwY2lvbiA9ICJHdcOtYXMgcsOhcGlkYXMgeSBsaXN0YXMgZGUgYXBveW8iLAogICAgICAgICAgICAgICAgICAgIGljb25vID0gSWNvbnMuRGVmYXVsdC5DaGVja2xpc3QsCiAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHsgb25OYXZpZ2F0ZSgiYXNpc3RlbnRlcyIpIH0sCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci53ZWlnaHQoMWYpCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIFJvdygKICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCksCiAgICAgICAgICAgICAgICBob3Jpem9udGFsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSgxMi5kcCkKICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICBNZW51R3JpZENhcmQoCiAgICAgICAgICAgICAgICAgICAgdGl0dWxvID0gIkRJU1RSSUJVQ0nDk04iLAogICAgICAgICAgICAgICAgICAgIGRlc2NyaXBjaW9uID0gIldoYXRzQXBwOiBkZXN0aW5hdGFyaW9zLCBuaXZlbGVzIGUgaGlzdG9yaWFsIiwKICAgICAgICAgICAgICAgICAgICBpY29ubyA9IEljb25zLkRlZmF1bHQuU2VuZCwKICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0geyBvbk5hdmlnYXRlKCJkaXN0cmlidWNpb24iKSB9LAogICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIud2VpZ2h0KDFmKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgTWVudUdyaWRDYXJkKAogICAgICAgICAgICAgICAgICAgIHRpdHVsbyA9ICJBSlVTVEVTIiwKICAgICAgICAgICAgICAgICAgICBkZXNjcmlwY2lvbiA9ICJDYXNldGFzLCBwcmVmZXJlbmNpYXMgeSByZXNwYWxkbyIsCiAgICAgICAgICAgICAgICAgICAgaWNvbm8gPSBJY29ucy5EZWZhdWx0LlNldHRpbmdzLAogICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7IG9uTmF2aWdhdGUoImNvbmZpZ3VyYWNpb24iKSB9LAogICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIud2VpZ2h0KDFmKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9CgpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1biBNZW51R3JpZENhcmQoCiAgICB0aXR1bG86IFN0cmluZywKICAgIGRlc2NyaXBjaW9uOiBTdHJpbmcsCiAgICBpY29ubzogSW1hZ2VWZWN0b3IsCiAgICBvbkNsaWNrOiAoKSAtPiBVbml0LAogICAgbW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIKKSB7CiAgICBDYXJkKAogICAgICAgIG1vZGlmaWVyID0gbW9kaWZpZXIKICAgICAgICAgICAgLmhlaWdodCgxNjguZHApCiAgICAgICAgICAgIC5jbGlja2FibGUob25DbGljayA9IG9uQ2xpY2spLAogICAgICAgIGNvbG9ycyA9IENhcmREZWZhdWx0cy5jYXJkQ29sb3JzKGNvbnRhaW5lckNvbG9yID0gQ292YVN1cmZhY2VEYXJrKSwKICAgICAgICBib3JkZXIgPSBCb3JkZXJTdHJva2UoMS5kcCwgQ292YU5lb25Cb3JkZXIpLAogICAgICAgIHNoYXBlID0gUm91bmRlZENvcm5lclNoYXBlKDE2LmRwKQogICAgKSB7CiAgICAgICAgQ29sdW1uKAogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgICAgICAuZmlsbE1heFNpemUoKQogICAgICAgICAgICAgICAgLnBhZGRpbmcoMTYuZHApLAogICAgICAgICAgICB2ZXJ0aWNhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuU3BhY2VCZXR3ZWVuCiAgICAgICAgKSB7CiAgICAgICAgICAgIFN1cmZhY2UoCiAgICAgICAgICAgICAgICBzaGFwZSA9IFJvdW5kZWRDb3JuZXJTaGFwZSgxMC5kcCksCiAgICAgICAgICAgICAgICBjb2xvciA9IENvdmFHcmVlblByaW1hcnkuY29weShhbHBoYSA9IDAuMjJmKSwKICAgICAgICAgICAgICAgIGJvcmRlciA9IEJvcmRlclN0cm9rZSgxLmRwLCBDb3ZhR3JlZW5QcmltYXJ5LmNvcHkoYWxwaGEgPSAwLjU1ZikpCiAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgSWNvbigKICAgICAgICAgICAgICAgICAgICBpbWFnZVZlY3RvciA9IGljb25vLAogICAgICAgICAgICAgICAgICAgIGNvbnRlbnREZXNjcmlwdGlvbiA9IHRpdHVsbywKICAgICAgICAgICAgICAgICAgICB0aW50ID0gQ292YUdyZWVuUHJpbWFyeSwKICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnBhZGRpbmcoMTAuZHApLnNpemUoMjYuZHApCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICAgICAgQ29sdW1uKHZlcnRpY2FsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSg0LmRwKSkgewogICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICAgICB0ZXh0ID0gdGl0dWxvLAogICAgICAgICAgICAgICAgICAgIGZvbnRTaXplID0gMTUuc3AsCiAgICAgICAgICAgICAgICAgICAgZm9udFdlaWdodCA9IEZvbnRXZWlnaHQuQm9sZCwKICAgICAgICAgICAgICAgICAgICBjb2xvciA9IENvdmFUZXh0UHJpbWFyeQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICAgICB0ZXh0ID0gZGVzY3JpcGNpb24sCiAgICAgICAgICAgICAgICAgICAgZm9udFNpemUgPSAxMi5zcCwKICAgICAgICAgICAgICAgICAgICBjb2xvciA9IENvdmFUZXh0U2Vjb25kYXJ5LAogICAgICAgICAgICAgICAgICAgIGxpbmVIZWlnaHQgPSAxNS5zcAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9Cg==
+package com.cova.esencial.ui.screens
+
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.*
+import androidx.compose.material3.*
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import com.cova.esencial.data.local.entities.CasetaEntity
+import com.cova.esencial.ui.components.OfflineStatusBadge
+import com.cova.esencial.ui.theme.*
+import com.cova.esencial.viewmodel.CovaUiState
+
+@Composable
+fun HomeScreen(
+    uiState: CovaUiState,
+    onSelectCaseta: (String) -> Unit,
+    onNavigate: (String) -> Unit
+) {
+    Scaffold(
+        containerColor = CovaBgDark
+    ) { padding ->
+        Column(
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(padding)
+                .verticalScroll(rememberScrollState())
+                .padding(16.dp),
+            verticalArrangement = Arrangement.spacedBy(16.dp)
+        ) {
+            // Cabecera COVA + Configuración + Estado Offline
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Column {
+                    Text(
+                        text = "COVA",
+                        fontSize = 30.sp,
+                        fontWeight = FontWeight.ExtraBold,
+                        letterSpacing = 2.sp,
+                        color = CovaTextPrimary
+                    )
+                    Text(
+                        text = "Asistencia Operativa · v2.0",
+                        fontSize = 13.sp,
+                        color = CovaNeonCyan
+                    )
+                }
+                IconButton(
+                    onClick = { onNavigate("configuracion") },
+                    colors = IconButtonDefaults.iconButtonColors(
+                        containerColor = CovaSurfaceDark
+                    )
+                ) {
+                    Icon(
+                        imageVector = Icons.Default.Settings,
+                        contentDescription = "Configuración",
+                        tint = CovaTextPrimary
+                    )
+                }
+            }
+
+            OfflineStatusBadge()
+
+            // Selector de Caseta
+            Card(
+                colors = CardDefaults.cardColors(containerColor = CovaSurfaceDark),
+                border = BorderStroke(1.dp, CovaBorder),
+                shape = RoundedCornerShape(14.dp)
+            ) {
+                Column(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(14.dp),
+                    verticalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Text(
+                            text = "CASETA OPERATIVA",
+                            fontSize = 12.sp,
+                            fontWeight = FontWeight.Bold,
+                            color = CovaTextSecondary
+                        )
+                        val activa = uiState.casetaActiva
+                        if (activa != null) {
+                            Text(
+                                text = "Módulos: ${activa.modulos}",
+                                fontSize = 13.sp,
+                                fontWeight = FontWeight.Bold,
+                                color = CovaGreenPrimary
+                            )
+                        }
+                    }
+
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        uiState.casetas.forEach { caseta: CasetaEntity ->
+                            val selected = caseta.codigo == uiState.casetaActiva?.codigo
+                            FilterChip(
+                                selected = selected,
+                                onClick = { onSelectCaseta(caseta.codigo) },
+                                label = {
+                                    Text(
+                                        text = caseta.nombre.removePrefix("Caseta "),
+                                        fontWeight = if (selected) FontWeight.Bold else FontWeight.Medium
+                                    )
+                                },
+                                colors = FilterChipDefaults.filterChipColors(
+                                    selectedContainerColor = CovaGreenPrimary,
+                                    selectedLabelColor = CovaBgDark,
+                                    containerColor = CovaSurfaceElevated,
+                                    labelColor = CovaTextPrimary
+                                ),
+                                modifier = Modifier.weight(1f)
+                            )
+                        }
+                    }
+                }
+            }
+
+            // Cuadrícula de 2 columnas con los 4 accesos principales
+            Text(
+                text = "MÓDULOS PRINCIPALES",
+                fontSize = 12.sp,
+                fontWeight = FontWeight.Bold,
+                color = CovaTextSecondary
+            )
+
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(12.dp)
+            ) {
+                MenuGridCard(
+                    titulo = "REPORTES",
+                    descripcion = "Inicio, cierre, novedades e incidentes",
+                    icono = Icons.Default.Description,
+                    onClick = { onNavigate("reportes") },
+                    modifier = Modifier.weight(1f)
+                )
+                MenuGridCard(
+                    titulo = "RECORRIDOS",
+                    descripcion = "Plantillas por caseta e historial",
+                    icono = Icons.Default.DirectionsWalk,
+                    onClick = { onNavigate("recorridos") },
+                    modifier = Modifier.weight(1f)
+                )
+            }
+
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(12.dp)
+            ) {
+                MenuGridCard(
+                    titulo = "MANUAL",
+                    descripcion = "Consignas, protocolos y búsqueda",
+                    icono = Icons.Default.MenuBook,
+                    onClick = { onNavigate("manual") },
+                    modifier = Modifier.weight(1f)
+                )
+                MenuGridCard(
+                    titulo = "ASISTENTES\nDE TURNO",
+                    descripcion = "Guías rápidas y listas de apoyo",
+                    icono = Icons.Default.Checklist,
+                    onClick = { onNavigate("asistentes") },
+                    modifier = Modifier.weight(1f)
+                )
+            }
+
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(12.dp)
+            ) {
+                MenuGridCard(
+                    titulo = "DISTRIBUCIÓN",
+                    descripcion = "WhatsApp: destinatarios, niveles e historial",
+                    icono = Icons.Default.Send,
+                    onClick = { onNavigate("distribucion") },
+                    modifier = Modifier.weight(1f)
+                )
+                MenuGridCard(
+                    titulo = "AJUSTES",
+                    descripcion = "Casetas, preferencias y respaldo",
+                    icono = Icons.Default.Settings,
+                    onClick = { onNavigate("configuracion") },
+                    modifier = Modifier.weight(1f)
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun MenuGridCard(
+    titulo: String,
+    descripcion: String,
+    icono: ImageVector,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    Card(
+        modifier = modifier
+            .height(168.dp)
+            .clickable(onClick = onClick),
+        colors = CardDefaults.cardColors(containerColor = CovaSurfaceDark),
+        border = BorderStroke(1.dp, CovaNeonBorder),
+        shape = RoundedCornerShape(16.dp)
+    ) {
+        Column(
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(16.dp),
+            verticalArrangement = Arrangement.SpaceBetween
+        ) {
+            Surface(
+                shape = RoundedCornerShape(10.dp),
+                color = CovaGreenPrimary.copy(alpha = 0.22f),
+                border = BorderStroke(1.dp, CovaGreenPrimary.copy(alpha = 0.55f))
+            ) {
+                Icon(
+                    imageVector = icono,
+                    contentDescription = titulo,
+                    tint = CovaGreenPrimary,
+                    modifier = Modifier.padding(10.dp).size(26.dp)
+                )
+            }
+            Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                Text(
+                    text = titulo,
+                    fontSize = 15.sp,
+                    fontWeight = FontWeight.Bold,
+                    color = CovaTextPrimary
+                )
+                Text(
+                    text = descripcion,
+                    fontSize = 12.sp,
+                    color = CovaTextSecondary,
+                    lineHeight = 15.sp
+                )
+            }
+        }
+    }
+}
