@@ -46,13 +46,14 @@ class CovaEsencialUnitTest {
         // el test no debe depender de org.json para nada. El JSON de casetas
         // es una estructura fija y conocida, así que se extraen los pares
         // codigo/modulos con una expresión regular.
-        // (Verificado 2026-11-29 contra initial_cova_data.json real: extrae
-        // exactamente SUR=1 y 5, CENTRAL=3, CENOTE=4.)
+        // (Verificado 2026-12-09 contra initial_cova_data.json real: extrae
+        // exactamente SUR=1 y 5, CENTRAL=4, PARQUE=2, SENDERO=3, sin CENOTE.
+        // Mapa real de Victor, según sus textos de trabajo.)
         val pares = Regex(
             """\{\s*"codigo"\s*:\s*"([^"]+)"[^}]*"modulos"\s*:\s*"([^"]+)""""
         ).findAll(texto).map { it.groupValues[1] to it.groupValues[2] }.toList()
 
-        assertEquals("Debe haber 3 casetas en el seed", 3, pares.size)
+        assertEquals("Debe haber 4 casetas en el seed", 4, pares.size)
 
         val codigos = mutableSetOf<String>()
         val mapaModulos = mutableMapOf<String, String>()
@@ -63,8 +64,10 @@ class CovaEsencialUnitTest {
         }
 
         assertEquals("1 y 5", mapaModulos["SUR"])
-        assertEquals("3", mapaModulos["CENTRAL"])
-        assertEquals("4", mapaModulos["CENOTE"])
+        assertEquals("4", mapaModulos["CENTRAL"])
+        assertEquals("2", mapaModulos["PARQUE"])
+        assertEquals("3", mapaModulos["SENDERO"])
+        assertFalse("Cenote no es una zona con módulo", mapaModulos.containsKey("CENOTE"))
     }
 
     @Test
